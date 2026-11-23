@@ -1,0 +1,17 @@
+{
+  "displayName": "MimiSmart 助手",
+  "shortDescription": "在 Kimi 中创建并检查 MimiSmart 自动化脚本",
+  "longDescription": "依据 MimiSmart 文档和社区示例，创建并检查 MimiScript 脚本以及 logic.xml 配置片段。",
+  "developerName": "本地开发者",
+  "tryPrompts": [
+    "根据我的 logic.xml 创建防漏水脚本",
+    "查找气候控制示例并适配我的设备",
+    "检查 MimiScript 脚本并解释可能的错误"
+  ],
+  "skillOverrides": {
+    "mimismart-assistant": {
+      "displayName": "MimiSmart 助手",
+      "description": "用于 MimiSmart、MimiScript、MimiLogic 和 logic.xml：生成、查找和检查智能家居自动化脚本。"
+    }
+  }
+}

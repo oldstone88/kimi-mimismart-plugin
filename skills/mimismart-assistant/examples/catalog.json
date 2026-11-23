@@ -1,0 +1,2506 @@
+[
+  {
+    "path": "AC3/changeMode.txt",
+    "category": "AC3",
+    "description": "AC3-rezhimi",
+    "tag": "item",
+    "size": 1087,
+    "sha256": "29205dc14f02f24407c510e8bb86a446f6eb5669097da6777525334a1d245d5e"
+  },
+  {
+    "path": "AC3/readme.md",
+    "category": "AC3",
+    "description": "",
+    "tag": "",
+    "size": 577,
+    "sha256": "f770f33f945b125179f6d3865656a47d1a2251456843b90c3fd5bde0676abdd4"
+  },
+  {
+    "path": "MicroD/3-micro.cpp",
+    "category": "MicroD",
+    "description": "Релле",
+    "tag": "import-script",
+    "size": 3553,
+    "sha256": "135767dec4d14edf13e86bc3ab3fdf59e8187e3ddd71060268a18646e7f443ab"
+  },
+  {
+    "path": "NEST/NESTCONTROL.cpp",
+    "category": "NEST",
+    "description": "NESTDIM",
+    "tag": "item",
+    "size": 3121,
+    "sha256": "1c066ef2b18657205bbc89800dc25c97daa6b6081c410508ac2101744bff7470"
+  },
+  {
+    "path": "NEST/NESTNODIM.cpp",
+    "category": "NEST",
+    "description": "NEST",
+    "tag": "item",
+    "size": 1663,
+    "sha256": "a095deaaf33a4f0fccaef7b7be344a4020bd39a9c074c28b4e217ca1d8473a4d"
+  },
+  {
+    "path": "NEST/NESTVENTGORODYAHT.cpp",
+    "category": "NEST",
+    "description": "NESTVENT",
+    "tag": "import-script",
+    "size": 1902,
+    "sha256": "b08556045f16559cd35900fdb9889eacc3955f9f3bf2fc3029d81c68718759e0"
+  },
+  {
+    "path": "NEST/NEWNESTCITY.txt",
+    "category": "NEST",
+    "description": "Сити НЭСТ",
+    "tag": "import-script",
+    "size": 1440,
+    "sha256": "e06ac3fca7ff2893bedaa5730851053dd7de6e646fb959d6e5ac77a22a920665"
+  },
+  {
+    "path": "readme.md",
+    "category": "Общее",
+    "description": "",
+    "tag": "",
+    "size": 927,
+    "sha256": "e2c54acfe189c5819263a91375d4787e7111803ea9e0019e0591f1302ab89e1c"
+  },
+  {
+    "path": "relayOfreboot/errorMeter.txt",
+    "category": "relayOfreboot",
+    "description": "",
+    "tag": "",
+    "size": 1,
+    "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  {
+    "path": "relayOfreboot/readme.md",
+    "category": "relayOfreboot",
+    "description": "",
+    "tag": "",
+    "size": 698,
+    "sha256": "533f5236fac5375247fe49d0780c603ada539a69604379eb6764b3b237e62adf"
+  },
+  {
+    "path": "баги/DMDandSW.cpp",
+    "category": "баги",
+    "description": "",
+    "tag": "",
+    "size": 2883,
+    "sha256": "e1dfd6ffcc0ab543a5ec8e1df27f3cce7fb24a10480b8c304ccb0c56c4c9bd58"
+  },
+  {
+    "path": "баги/DMDandSW.txt",
+    "category": "баги",
+    "description": "",
+    "tag": "",
+    "size": 762,
+    "sha256": "fcacff446df8fb7987a072d34806065f26348b18fc7e9149ce0699d0b56ed460"
+  },
+  {
+    "path": "баги/Время на Omega2p/readme.md",
+    "category": "баги",
+    "description": "",
+    "tag": "",
+    "size": 645,
+    "sha256": "47772d9faefad37632a1cae2eb7bef47648312e7b1dc658dfbff6ee70a9c9f09"
+  },
+  {
+    "path": "баги/отслеживание действий.cpp",
+    "category": "баги",
+    "description": "Отслежтвание действий",
+    "tag": "import-script",
+    "size": 716,
+    "sha256": "5fbec737354e57c2431e36e34b5fbae3f70e124355cd8f650473c688775b0333"
+  },
+  {
+    "path": "баги/СпамПротечки.cpp",
+    "category": "баги",
+    "description": "Скрипт игнорирования протески 30 минут",
+    "tag": "import-script",
+    "size": 3301,
+    "sha256": "97a50ce4adc32f410457d45af25e5734efaf1b78c8cf5f944a07475e77d58122"
+  },
+  {
+    "path": "Водоснабжение/alarm_leak_ashgabat_kvartira(RHX).txt",
+    "category": "Водоснабжение",
+    "description": "Проврека протечки при ложном срабатывании с открытием и закрытием клапана",
+    "tag": "import-script",
+    "size": 9037,
+    "sha256": "d9df6a6cb47eefc1fe298e3971ed44c92e483f0799f60ab75368d839a6233a57"
+  },
+  {
+    "path": "Водоснабжение/alarm_leak_bayram.txt",
+    "category": "Водоснабжение",
+    "description": "Проврека протечки при ложном срабатывании с открытием клапана",
+    "tag": "import-script",
+    "size": 8882,
+    "sha256": "e5f9f9429d45c5ef11221bb32b44bc6061cbe3306bb0cf8dd0c400a755098880"
+  },
+  {
+    "path": "Водоснабжение/Автосброс воды по температуре.cpp",
+    "category": "Водоснабжение",
+    "description": "Спуск",
+    "tag": "import-script",
+    "size": 1151,
+    "sha256": "75ff3602d439ed11414a8ed3c0570db72f208fa782e2629317e20c4c57da51c3"
+  },
+  {
+    "path": "Водоснабжение/Клапан RHX без клапана.cpp",
+    "category": "Водоснабжение",
+    "description": "Протечка RHX без клапана",
+    "tag": "item",
+    "size": 3305,
+    "sha256": "722246acd87fe411f5359cd6b0f6a0f679d3d17182dca9b561c48e5a66a22881"
+  },
+  {
+    "path": "Водоснабжение/Клапан RHX.cpp",
+    "category": "Водоснабжение",
+    "description": "Клапан из RHX",
+    "tag": "import-script",
+    "size": 889,
+    "sha256": "0f2db24b373b187d8a0b7d9d2b75c4eeec5b22fd86dc8c927c90c695711a5b4c"
+  },
+  {
+    "path": "Водоснабжение/Клапан RRC(2 лампы).cpp",
+    "category": "Водоснабжение",
+    "description": "Клапан",
+    "tag": "import-script",
+    "size": 1206,
+    "sha256": "739d6966e3464ead40770d4ac71942d980a0f54cbf4ac0af3bd8509012cdc9c9"
+  },
+  {
+    "path": "Водоснабжение/Оповещение в TG о протечке(Прежде требуется установить скрипт TG).c",
+    "category": "Водоснабжение",
+    "description": "Работа с телеграмм бот @smart48.ru - Отправка уведомлений о протечках",
+    "tag": "import-script",
+    "size": 2733,
+    "sha256": "a854cf169cbe7882b58cc3e8d18f9dac7dcc132419787c13145aacbc6e8f6833"
+  },
+  {
+    "path": "Водоснабжение/Отключение протечки по движению.cpp",
+    "category": "Водоснабжение",
+    "description": "Отключение протечки по движению",
+    "tag": "item",
+    "size": 944,
+    "sha256": "7374c4f148670d23043e5e690e26f675761dd2cc6fcdb8041450251223c7556d"
+  },
+  {
+    "path": "Водоснабжение/Протечка Нептун для см12.cpp",
+    "category": "Водоснабжение",
+    "description": "Протечка",
+    "tag": "import-script",
+    "size": 8400,
+    "sha256": "d38e20fd44d0f643f3127cb9e47cc9f6093503a2d2b1bf59b84a6a55817597b4"
+  },
+  {
+    "path": "Водоснабжение/Протечки на SW_V1.cpp",
+    "category": "Водоснабжение",
+    "description": "Протечка",
+    "tag": "item",
+    "size": 10797,
+    "sha256": "85ed2fb35f8d4dee39fa690b70396ecc5c9c7716b4f63e37bfe779407e664678"
+  },
+  {
+    "path": "Водоснабжение/Протечки на SW_V2.cpp",
+    "category": "Водоснабжение",
+    "description": "Протечка",
+    "tag": "item",
+    "size": 8388,
+    "sha256": "ffd45fb7342c0dfe4fcd9f2b7d11b66fab3b72989597efba2242a455e2770d9a"
+  },
+  {
+    "path": "Водоснабжение/Сброс протечки.cpp",
+    "category": "Водоснабжение",
+    "description": "Сброс протечки",
+    "tag": "item",
+    "size": 4237,
+    "sha256": "dfada365c4185f47c0fe8d0304a816efa8a7161e08d4a48fcad0fed304c01f6c"
+  },
+  {
+    "path": "Водоснабжение/Уборка по времени.c",
+    "category": "Водоснабжение",
+    "description": "АвтоУборка",
+    "tag": "item",
+    "size": 745,
+    "sha256": "78b666635a1c5f5f1d3b2023f31917fc9c9899740b2de5315d5e8b56f66c1886"
+  },
+  {
+    "path": "Ворота/Ворота откр-стоп-закр.cpp",
+    "category": "Ворота",
+    "description": "Ворота откр-стоп-закр",
+    "tag": "import-script",
+    "size": 4515,
+    "sha256": "1fcb5c5f54c04a1821ebddb1b875e435c68faaacb6aba65b5b44c05987e91a17"
+  },
+  {
+    "path": "Ворота/Ворота открыть-стоп-закрыть и 1 геркон на закрытие.c",
+    "category": "Ворота",
+    "description": "",
+    "tag": "",
+    "size": 4236,
+    "sha256": "3da0f900181e44e6606a7ba4e8e82e85b86614ba94eea2dfcaa6254f28d24443"
+  },
+  {
+    "path": "Ворота/Ворота с 1м герконом и 1й кнопкой.txt",
+    "category": "Ворота",
+    "description": "Ворота - обратная связь, полное управление",
+    "tag": "import-script",
+    "size": 2860,
+    "sha256": "b359f2418459eb07185946df0d57867eee1d5891bc0086b9cfc2970a6b046d24"
+  },
+  {
+    "path": "Ворота/Ворота с герконами и 1 кнопкой.txt",
+    "category": "Ворота",
+    "description": "Ворота - обратная связь, полное управление",
+    "tag": "import-script",
+    "size": 2127,
+    "sha256": "5d967ada8bcb7992ba88a09fa4f3798fd95dde7704dcdad38e7c172545dd21e9"
+  },
+  {
+    "path": "Диагностика/Вывод нажатия на кнопку.txt",
+    "category": "Диагностика",
+    "description": "Лог выключателей",
+    "tag": "import-script",
+    "size": 11034,
+    "sha256": "800baf8056a5285238984ec8c95681a18c522c5656d100ea6ee4baf9ad6878fd"
+  },
+  {
+    "path": "Для запуска/Автоматизации ВКЛ.txt",
+    "category": "Для запуска",
+    "description": "Автоматизация ВКЛ",
+    "tag": "item",
+    "size": 9865,
+    "sha256": "c1af021eafc632c25a7421773b905e5b26dff94504a44eca974dcd7fa03a524e"
+  },
+  {
+    "path": "Для запуска/Автоматизации ВЫКЛ.txt",
+    "category": "Для запуска",
+    "description": "Автоматизация ВЫКЛ",
+    "tag": "item",
+    "size": 10152,
+    "sha256": "ec60e4ce5e94615c503060ed49424310899d8cedaedabdee26f5e6c9c3c1cd1d"
+  },
+  {
+    "path": "Для запуска/Автоматизации.cpp",
+    "category": "Для запуска",
+    "description": "Автоматизация",
+    "tag": "item",
+    "size": 25470,
+    "sha256": "a070999ae5cadf0935ef0cd2f87b9f40f7dbe31f84539b22ab85cd7a2ef41ce9"
+  },
+  {
+    "path": "Для запуска/ВКЛ-ВЫКЛ_ВСЁ.cpp",
+    "category": "Для запуска",
+    "description": "Выкл. весь cвет",
+    "tag": "item",
+    "size": 25336,
+    "sha256": "3bf24ebd473369c7d3f0895e35f4ea3e32b9d76ec4ed3085a3e7095509ee09e8"
+  },
+  {
+    "path": "Для запуска/ВключитьВсё.cpp",
+    "category": "Для запуска",
+    "description": "Вкл. весь всет",
+    "tag": "item",
+    "size": 14960,
+    "sha256": "f6b6aded861a41b39f3cf08dd9104a5745db084f150e9a482fd9f7654315b31d"
+  },
+  {
+    "path": "Для запуска/ВЫКЛ.ВСЁ с включением.txt",
+    "category": "Для запуска",
+    "description": "Внесите значение 1 или 0",
+    "tag": "item",
+    "size": 16345,
+    "sha256": "6799f12f392458eafbd3b5fc7456274ec6b0f3e58ddf004226a7c41a2fdd8acd"
+  },
+  {
+    "path": "Для запуска/ВыключитьВсё.cpp",
+    "category": "Для запуска",
+    "description": "Выкл. весь cвет",
+    "tag": "item",
+    "size": 14968,
+    "sha256": "c7cc5fb18c7f7a5b366d72f6a09928034093baa40e694c8135f79daef6354edf"
+  },
+  {
+    "path": "Для запуска/Вытяжка к свету с задержками.cpp",
+    "category": "Для запуска",
+    "description": "Вытяжка-свет",
+    "tag": "item",
+    "size": 1905,
+    "sha256": "47f5d3adcb6ebe2f67eefcd37dacd432194aaaf9682f0548ac6a4e9c5df41b26"
+  },
+  {
+    "path": "Для запуска/Вытяжки по свету сразу.cpp",
+    "category": "Для запуска",
+    "description": "Блоки питания",
+    "tag": "item",
+    "size": 3716,
+    "sha256": "c4137f6a11409be3d526e591f818c8bc7e606856b5e042c83f6e6b6c5183ee13"
+  },
+  {
+    "path": "Для запуска/Доп. Охрана.cpp",
+    "category": "Для запуска",
+    "description": "Доп. Охрана",
+    "tag": "item",
+    "size": 3667,
+    "sha256": "b8d67d90c4bdf45d24c7203ff1e098eba27bb24bb99ea7af8f84a5f9ae60f41c"
+  },
+  {
+    "path": "Для запуска/Импульс.cpp",
+    "category": "Для запуска",
+    "description": "Импульс",
+    "tag": "import-script",
+    "size": 438,
+    "sha256": "d59dc6b458ba980d51ce0ade71e8e9a9b5bab9fd9522f45e4d38e593a89d8b28"
+  },
+  {
+    "path": "Для запуска/Кино.cpp",
+    "category": "Для запуска",
+    "description": "Внесите значение 1 или 0",
+    "tag": "item",
+    "size": 21066,
+    "sha256": "0fe74a3b64d63b65dffff66ae87c1b53a8cd29fc8b64e7a23d43267768d824da"
+  },
+  {
+    "path": "Для запуска/Климат для всех.cpp",
+    "category": "Для запуска",
+    "description": "Климат",
+    "tag": "import-script",
+    "size": 2345,
+    "sha256": "183b57afab3011d45f487bbdf76b999bf23b47409e5bfb9f1bed1ce87ab3d7f5"
+  },
+  {
+    "path": "Для запуска/Климат МИКРО.cpp",
+    "category": "Для запуска",
+    "description": "Климат",
+    "tag": "import-script",
+    "size": 1828,
+    "sha256": "37c04e61b51bed8c89d5ef537736d4e692e0942f616e2e8dce88502d33bd8d00"
+  },
+  {
+    "path": "Для запуска/Климат универсальный.cpp",
+    "category": "Для запуска",
+    "description": "Климат",
+    "tag": "import-script",
+    "size": 3620,
+    "sha256": "0a2dec122c15519e7642f41f7cd957d096366bc88655c15c8109cb920717dd70"
+  },
+  {
+    "path": "Для запуска/Мастер Штора IOX.cpp",
+    "category": "Для запуска",
+    "description": "Групповое управление шторами",
+    "tag": "import-script",
+    "size": 5852,
+    "sha256": "b5f92c439d374a2d8a04ec96067c9e3b64ef47a08ac940618a3aeb6dfd82323d"
+  },
+  {
+    "path": "Для запуска/Мастер Штора.cpp",
+    "category": "Для запуска",
+    "description": "Групповое управление шторами",
+    "tag": "import-script",
+    "size": 6990,
+    "sha256": "446a088251a53e2fb58db7d11d1eb07ab44a7715f0ca880ff2ad021509c2c249"
+  },
+  {
+    "path": "Для запуска/Оповещение о пожаре.cpp",
+    "category": "Для запуска",
+    "description": "Пожарная тревога",
+    "tag": "item",
+    "size": 2830,
+    "sha256": "06b9859afec1b3e1f14ddb83ebffee696c34a50b7b0f8b6502e8b0fb4aa2d3ee"
+  },
+  {
+    "path": "Для запуска/Охрана AC3.cpp",
+    "category": "Для запуска",
+    "description": "Полная охрана c дополнительными функциями по сработке",
+    "tag": "item",
+    "size": 5839,
+    "sha256": "ecbb7bd548fe57ea07e42b8d81d0c036f7011bc08ece5dbe30b37e3a0e0b44fb"
+  },
+  {
+    "path": "Для запуска/Охрана по зонам.cpp",
+    "category": "Для запуска",
+    "description": "Охрана",
+    "tag": "item",
+    "size": 4128,
+    "sha256": "2460520bc0f1e968e64d11ce7ca4aea24d653cf1c10c35bf6dcd358fb0b60ae1"
+  },
+  {
+    "path": "Для запуска/Охрана.cpp",
+    "category": "Для запуска",
+    "description": "Полная охрана c дополнительными функциями по сработке",
+    "tag": "item",
+    "size": 6317,
+    "sha256": "abb8aa3bd6a84466fb4e31fc859435846e756b6885f5896474943aacb86851d6"
+  },
+  {
+    "path": "Для запуска/Протечка на SW с оповещением в TG(Прежде требуется установить скрипт TG).c",
+    "category": "Для запуска",
+    "description": "Протечка",
+    "tag": "item",
+    "size": 9462,
+    "sha256": "1dd0c85ce4fcf05d4608745a3b9400d661a99acf79e00d20f481497ea98fbdb3"
+  },
+  {
+    "path": "Для запуска/Свет с БП.cpp",
+    "category": "Для запуска",
+    "description": "Блоки питания",
+    "tag": "import-script",
+    "size": 3315,
+    "sha256": "a5dcca21e9f0222ccdc3bb618e3ac5e3be02419127f0605e5d8738334c3ad0f7"
+  },
+  {
+    "path": "Для запуска/Уборка.cpp",
+    "category": "Для запуска",
+    "description": "Уборка",
+    "tag": "item",
+    "size": 7391,
+    "sha256": "d3822cc695193fe5d3678b5010653c97c7030c82b2d0e47829e3369252893820"
+  },
+  {
+    "path": "Для запуска/Эмитания присутствия.cpp",
+    "category": "Для запуска",
+    "description": "Присутствие",
+    "tag": "item",
+    "size": 2738,
+    "sha256": "282bb2c9ed1236f6b27677e12886ffc76cf1e48ce0ee19e0212647332e6b7ee9"
+  },
+  {
+    "path": "Домофон/Звонок в мультирум c громкостью.cpp",
+    "category": "Домофон",
+    "description": "Звонок на медиаточку",
+    "tag": "item",
+    "size": 3297,
+    "sha256": "aced80c698264c7457fa6fd75c3ff5daf7ddc43b2ce2132aff6a4e209d7619a7"
+  },
+  {
+    "path": "Домофон/Звонок в мультирум.cpp",
+    "category": "Домофон",
+    "description": "Звонок на медиаточку",
+    "tag": "item",
+    "size": 2392,
+    "sha256": "e8dd787071b390178a96bacf8c9db49d7a558af076524b03378428b01d61a687"
+  },
+  {
+    "path": "Домофон/Звонок для AC3.cpp",
+    "category": "Домофон",
+    "description": "Звонок на медиаточку",
+    "tag": "item",
+    "size": 336,
+    "sha256": "8bff3f9c38f72f429a28044e8d493a018ffe88fd0c9af2a8d3d66aa9b913c994"
+  },
+  {
+    "path": "Запоминание состояний/readme.md",
+    "category": "Запоминание состояний",
+    "description": "",
+    "tag": "",
+    "size": 196,
+    "sha256": "7817a0d4dfbf998c7c8292ecada14379b83e6d59818f8738ef780e802e159083"
+  },
+  {
+    "path": "Запоминание состояний/Диммер.c",
+    "category": "Запоминание состояний",
+    "description": "Сохранение состояния диммера",
+    "tag": "import-script",
+    "size": 1337,
+    "sha256": "79e7f0b8c4c97af2282835cb5c3497a2e9de8d74f2f38bc6c4fd6e0d529ee8a3"
+  },
+  {
+    "path": "Запоминание состояний/Кондиционер.c",
+    "category": "Запоминание состояний",
+    "description": "Сохранение состояния кондиционкра",
+    "tag": "import-script",
+    "size": 1383,
+    "sha256": "ece89564cf656e024a702a1b1f3c9ef74422b7e21bad0def57b0a89937f4e6e2"
+  },
+  {
+    "path": "Интеграции/AirMotor-Dooya.cpp",
+    "category": "Интеграции",
+    "description": "Мотор Airmotor",
+    "tag": "item",
+    "size": 1740,
+    "sha256": "60fb0986e0f5984817d50147de3a0a34591d6b4a283f0afdfb6b3977b1459166"
+  },
+  {
+    "path": "Интеграции/DALI/dali_addressing.txt",
+    "category": "Интеграции",
+    "description": "Скрипт для сканирования шины DALI и автоматической установки всем подключенным драйверам коротких адресов 1..n, n - количество подключенных драйверов",
+    "tag": "import-script",
+    "size": 6560,
+    "sha256": "c382a021b3ca88e3e66a3955556c113d616e346a4d6250653cffe6a9bdc694cf"
+  },
+  {
+    "path": "Интеграции/DALI/dali_short.txt",
+    "category": "Интеграции",
+    "description": "Скрипт изменения короткого адреса драйверу на шине DALI",
+    "tag": "import-script",
+    "size": 807,
+    "sha256": "8a847703b80e4ae10d9c2453ff9ac3321dc8c94f07db6d03445239f91ef3f60a"
+  },
+  {
+    "path": "Интеграции/DALI/Массовое изменение адреса.cpp",
+    "category": "Интеграции",
+    "description": "Скрипт изменения короткого адреса драйверу на шине DALI",
+    "tag": "item",
+    "size": 5721,
+    "sha256": "27675df5a4e47b955e5afc528179c7674c9fadb752dad42256122841d682d684"
+  },
+  {
+    "path": "Интеграции/Ecobee/ecobee.txt",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 2830,
+    "sha256": "f7a15fdf63b5732ee975de1ff16a8f0b24b27073fe383bcbea341161a83cc73b"
+  },
+  {
+    "path": "Интеграции/Ecobee/readme.md",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 2523,
+    "sha256": "10adda601421c1d80f9911e539da0aea8dd743bfb3391a30f2b3e485716b39c8"
+  },
+  {
+    "path": "Интеграции/forTestRs.cpp",
+    "category": "Интеграции",
+    "description": "Тест связи",
+    "tag": "item",
+    "size": 873,
+    "sha256": "3a75ee6b6bf149f0a6c8c5871df2aeb858ae44929097952335705fde0b92adee"
+  },
+  {
+    "path": "Интеграции/HDL_PTL4.1.cpp",
+    "category": "Интеграции",
+    "description": "Панель HDL",
+    "tag": "import-script",
+    "size": 6725,
+    "sha256": "8fd6b2e4aef223cab72e53a6f3fbd9dceb636fc43b61c8b72fae9c487817ea18"
+  },
+  {
+    "path": "Интеграции/ImpulseMeter/impulseCounter.txt",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 267,
+    "sha256": "6809438e612dadbefa13f7dda34da8464c5f280290246fdbaaf1e2115b1e1046"
+  },
+  {
+    "path": "Интеграции/ImpulseMeter/readme.txt",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 1383,
+    "sha256": "2a4b39758641990502de38971912ec6e00a31b95cf4a23edd6ba2dcfcffb7096"
+  },
+  {
+    "path": "Интеграции/Makel_T150.txt",
+    "category": "Интеграции",
+    "description": "Скрипт для интеграции счетчика электроэнергии Makel T150",
+    "tag": "import-script",
+    "size": 3767,
+    "sha256": "9125048f0d20b993e0c28e91d1a7abc73ef00f725120732f5ccd34dcd4420473"
+  },
+  {
+    "path": "Интеграции/NEST/nest-script.txt",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 1701,
+    "sha256": "28e08094bc5dd784c69e3997ac4dae300044c2203e8e38b5e6045b001fe5dbec"
+  },
+  {
+    "path": "Интеграции/NEST/readme.md",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 2282,
+    "sha256": "6ef3754c0ad7689745f94eb4cdeda43cdd45c0b3b31df491950d52e849254c14"
+  },
+  {
+    "path": "Интеграции/openterm+e-bus.cpp",
+    "category": "Интеграции",
+    "description": "Невотон",
+    "tag": "import-script",
+    "size": 6628,
+    "sha256": "609073b426683762370bd8c0a1ef64a5d28b5b3b7c7145a9a1e1ca9a544151da"
+  },
+  {
+    "path": "Интеграции/openweather/cuarm5m/openweather.txt",
+    "category": "Интеграции",
+    "description": "Скрипт проверки погоды OpenWether",
+    "tag": "import-script",
+    "size": 1412,
+    "sha256": "cdf810c8469a9c5a1ecf28a34e696b71e8d50895b72cb8c697f7a8732774d28b"
+  },
+  {
+    "path": "Интеграции/openweather/cuarm5m_legacy/weatherO.txt",
+    "category": "Интеграции",
+    "description": "Скрипт проверки погоды OpenWether",
+    "tag": "import-script",
+    "size": 2356,
+    "sha256": "ee4409d2b1dba00be1b0e736835eec0d1e2b59dac2fd0568844a6f24e1e11905"
+  },
+  {
+    "path": "Интеграции/openweather/omega/weatherO.txt",
+    "category": "Интеграции",
+    "description": "Скрипт проверки погоды OpenWether",
+    "tag": "import-script",
+    "size": 2356,
+    "sha256": "ee4409d2b1dba00be1b0e736835eec0d1e2b59dac2fd0568844a6f24e1e11905"
+  },
+  {
+    "path": "Интеграции/Planika/plantika.txt",
+    "category": "Интеграции",
+    "description": "Plantica fire",
+    "tag": "item",
+    "size": 1464,
+    "sha256": "20d8b1f9e9bd3696a154afc0f5af7c9ed47daf02a983362109774ecdb57692bc"
+  },
+  {
+    "path": "Интеграции/SoundSystem_A5C2/Omega/Arylic.txt",
+    "category": "Интеграции",
+    "description": "Имя пульта",
+    "tag": "",
+    "size": 1307,
+    "sha256": "deb096803b11673b5517352b37fd8f0f2506f4f9f649f9c875be1b333b1398eb"
+  },
+  {
+    "path": "Интеграции/SoundSystem_A5C2/RP/Arylic.txt",
+    "category": "Интеграции",
+    "description": "Имя пульта",
+    "tag": "",
+    "size": 1307,
+    "sha256": "3fd5265d4dee4c99c99da7191cd345ed5457dff31305c199f21b7471a9b36686"
+  },
+  {
+    "path": "Интеграции/Tantron с крутилкой.cpp",
+    "category": "Интеграции",
+    "description": "Tantron",
+    "tag": "import-script",
+    "size": 3676,
+    "sha256": "5fd311d90e447f8ce40a16d3c3b802ac1f654867c90bc13a9a06d1ea6179d6c2"
+  },
+  {
+    "path": "Интеграции/WB-MDM3v1.cpp",
+    "category": "Интеграции",
+    "description": "Диммер WB-MDM3",
+    "tag": "import-script",
+    "size": 3261,
+    "sha256": "802ab532437d4aff47cd1e10bb5d9e0e8e09037aa52c5e35895c3b8b672051b5"
+  },
+  {
+    "path": "Интеграции/WB-MDM3v2.cpp",
+    "category": "Интеграции",
+    "description": "Диммер WB-MDM3",
+    "tag": "import-script",
+    "size": 2844,
+    "sha256": "4ad91d04741423c9a5ad223dc6b8c51abaa2f6e45ea2db4c3c8acb9152520324"
+  },
+  {
+    "path": "Интеграции/WB-MSW v.3.cpp",
+    "category": "Интеграции",
+    "description": "Датчик WirenBoard",
+    "tag": "import-script",
+    "size": 2145,
+    "sha256": "cda6c5bc53f5558951d8bd5d86aef30b711067be76d46a1e24071b8aa76dca36"
+  },
+  {
+    "path": "Интеграции/Бассейны/DOZBOX2.0.c",
+    "category": "Интеграции",
+    "description": "Управление бассейном DOZBOX 2 br 57600 stop 1.0",
+    "tag": "import-script",
+    "size": 3318,
+    "sha256": "6e759b93876556fe1e0981b8fdc993f6e23d80bc9cecca69366b35703e5b2c42"
+  },
+  {
+    "path": "Интеграции/Датчик присутствия.cpp",
+    "category": "Интеграции",
+    "description": "Датчик расстояния br 256000",
+    "tag": "import-script",
+    "size": 1315,
+    "sha256": "f3c957cd3dede65301a30afa95a1903c6839d44b9f184b8d63abc3b10f81da64"
+  },
+  {
+    "path": "Интеграции/Камин по СК.cpp",
+    "category": "Интеграции",
+    "description": "Камин",
+    "tag": "import-script",
+    "size": 2769,
+    "sha256": "225005831df22e8a42367f87e45b457cb88bdee9ef866e479bf20e6d00563cde"
+  },
+  {
+    "path": "Интеграции/Меркурий 206(2 тарифа).cpp",
+    "category": "Интеграции",
+    "description": "Mercury 206RN (настройки RS485: 9600, stop 1, no parity)",
+    "tag": "import-script",
+    "size": 4806,
+    "sha256": "ec10a1736c90fc6d38a126c52d51317c911e6a0a6af5601a2205c247c18f56a4"
+  },
+  {
+    "path": "Интеграции/Панели Berker KNX 7566X593.cpp",
+    "category": "Интеграции",
+    "description": "Berker",
+    "tag": "import-script",
+    "size": 7088,
+    "sha256": "b8676efd82578103e6056bffd09bcc24b952fbf5f9ae3700a370056fb27fe50a"
+  },
+  {
+    "path": "Интеграции/Перезагрузка/readme.md",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 498,
+    "sha256": "08da36eaf59ca377c102327868188264d765fc4d390e4a76b1bd439420b381fa"
+  },
+  {
+    "path": "Интеграции/Перезагрузка/rebootFromCuarm.c",
+    "category": "Интеграции",
+    "description": "Перезагрузка реле",
+    "tag": "item",
+    "size": 1145,
+    "sha256": "0d9049289d3d55dccae0a08534eeb39ef482381b7bc240aab24e4fa144643418"
+  },
+  {
+    "path": "Интеграции/Пример расчета контрольной суммы CRC16.cpp",
+    "category": "Интеграции",
+    "description": "Расчет CRC16 для modbus",
+    "tag": "item",
+    "size": 1425,
+    "sha256": "40ed7a980015df45dc3a0808bfd81ddde38b556fda2e64939bdce15df43b15d8"
+  },
+  {
+    "path": "Интеграции/Проектор/JVC_LX-NZ30/JVC_LX-NZ30.txt",
+    "category": "Интеграции",
+    "description": "Проектор JVC LX-NZ30",
+    "tag": "item",
+    "size": 903,
+    "sha256": "a1e7b1501539553151536b632b8135bf9c7992d2fb35634c6c8fcbee568d1322"
+  },
+  {
+    "path": "Интеграции/Проектор/JVC_LX-NZ30/README.MD",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 382,
+    "sha256": "5a1e984aa220b9b75cb15989ac1220e4e8966df485711276a9cd9c502690e608"
+  },
+  {
+    "path": "Интеграции/Счетчик импульс 3 тарифа.cpp",
+    "category": "Интеграции",
+    "description": "Счетчик импульсов",
+    "tag": "import-script",
+    "size": 2477,
+    "sha256": "fd48f9859894ac4051f56aeb2845d33626e75c26a837cad6083ff78ace38a46d"
+  },
+  {
+    "path": "Интеграции/ТВ/Denon/DENON.txt",
+    "category": "Интеграции",
+    "description": "Имя пульта",
+    "tag": "",
+    "size": 2234,
+    "sha256": "b3f6d02ab9dfb6ab11bd4fb8747f6c8db22480c16ede116907183ab93e33f085"
+  },
+  {
+    "path": "Интеграции/ТВ/Denon/README.MD",
+    "category": "Интеграции",
+    "description": "",
+    "tag": "",
+    "size": 511,
+    "sha256": "c7ac7de37b425adb49107d2ebaceb8d1294084ac45dfe78f1466f8d59785420e"
+  },
+  {
+    "path": "Интеграции/ТВ/Denon_IRT.cpp",
+    "category": "Интеграции",
+    "description": "Имя пульта",
+    "tag": "",
+    "size": 5260,
+    "sha256": "7060ed54cf690a1923b2e0fe351c50aff65372ca8b38d5e48168a5e3dbfd5e49"
+  },
+  {
+    "path": "Интеграции/ТВ/SAMSUNG_IRT.txt",
+    "category": "Интеграции",
+    "description": "Имя пульта",
+    "tag": "",
+    "size": 4326,
+    "sha256": "c209ba609087d3667753c2af17b90b0c2eb47af6818c98cfa724784255068ad3"
+  },
+  {
+    "path": "Интеграции/Термостаты/MC6.c",
+    "category": "Интеграции",
+    "description": "Термостат MC6",
+    "tag": "import-script",
+    "size": 6396,
+    "sha256": "3d8b75b5f10da743ff18569155643abf2e796e38afde3c9e02bbd2f72c3da615"
+  },
+  {
+    "path": "Интеграции/Термостаты/SimensRDF302.cpp",
+    "category": "Интеграции",
+    "description": "Термостат RS Simens",
+    "tag": "import-script",
+    "size": 1193,
+    "sha256": "387c131bddd38b89669c32f314dcc03c518c734ceed7aef364db408740623e47"
+  },
+  {
+    "path": "Интеграции/Термостаты/sml1000.cpp",
+    "category": "Интеграции",
+    "description": "Термостат RS",
+    "tag": "import-script",
+    "size": 2490,
+    "sha256": "0690bd0619683eb579707c13797580019b5cd2218aa781c5cf007dea8c10a676"
+  },
+  {
+    "path": "Интеграции/Термостаты/Термостат RS LCF Touc.cpp",
+    "category": "Интеграции",
+    "description": "Термостат RS LCF Touch",
+    "tag": "import-script",
+    "size": 4473,
+    "sha256": "49864de3ab83cbefa21e87a0e0f97d6b62e71c1aca3738855189bb12a7a96c3c"
+  },
+  {
+    "path": "Интеграции/Термостаты/Термостат Techno KT-24 (Hysen HY607EC).cpp",
+    "category": "Интеграции",
+    "description": "Термостат Techno KT-24 (Hysen HY607EC)",
+    "tag": "import-script",
+    "size": 13041,
+    "sha256": "b5ab420d8f052a179bdc4b411cb64ada772215850577400d34af569c64c80533"
+  },
+  {
+    "path": "Интеграции/Фрамуга/Фрамуга.cpp",
+    "category": "Интеграции",
+    "description": "Фрамуга",
+    "tag": "import-script",
+    "size": 847,
+    "sha256": "f82600138f2c3328452f9596089f5d817873e80e945789170cdffa3cef67dfd1"
+  },
+  {
+    "path": "Интеграции/Шлюз DALI.cpp",
+    "category": "Интеграции",
+    "description": "DALI",
+    "tag": "import-script",
+    "size": 4619,
+    "sha256": "972004cd50a369f5cf0fe519bb0fd872f9911e9de4bcd492859b980da80fd20a"
+  },
+  {
+    "path": "Интеграции/Яндекс Погода/T и H.cpp",
+    "category": "Интеграции",
+    "description": "Скрипт проверки погоды Яндекс",
+    "tag": "import-script",
+    "size": 1459,
+    "sha256": "ef6c6dea8cc88a6602e35cdd7bca47a3d56f1a03ac97cbd013e34e5cafd77848"
+  },
+  {
+    "path": "Интеграции/Яндекс Погода/weatherB.txt",
+    "category": "Интеграции",
+    "description": "Скрипт проверки погоды Яндекс",
+    "tag": "import-script",
+    "size": 1948,
+    "sha256": "c040c70e492c21f6e29469162c0dda18596992cba5ea324936a139d318d71cf3"
+  },
+  {
+    "path": "Интеграции/Яндекс Погода/weathershort.txt",
+    "category": "Интеграции",
+    "description": "Скрипт проверки погоды Яндекс",
+    "tag": "import-script",
+    "size": 1460,
+    "sha256": "f983cd81d709508b96094714f5aaaa7afb1bacdc668829ecb3af3bbf052b39a0"
+  },
+  {
+    "path": "Климат/testRS.cpp",
+    "category": "Климат",
+    "description": "Оазис",
+    "tag": "item",
+    "size": 650,
+    "sha256": "01de6abfed16400962924adb3b85723f86124de8482eca596ff294670cbc6612"
+  },
+  {
+    "path": "Климат/Вентиляция/Breezart.txt",
+    "category": "Климат",
+    "description": "Скрипт к вентиляции Breezart Управление вентустановками на контроллере JL204C5, JL205 или JL206 (для электрического нагревателя, диапазон температур 5-35)",
+    "tag": "import-script",
+    "size": 4520,
+    "sha256": "6eaadb671d42d1709f7dc44e834e6a798f29db886366c330d1ca6fb15692390d"
+  },
+  {
+    "path": "Климат/Вентиляция/Carel CRSTDrAHAQ.c",
+    "category": "Климат",
+    "description": "Вентиляция Carel CRSTDrAHAQ",
+    "tag": "import-script",
+    "size": 2649,
+    "sha256": "cf7699449436f6e9dea89d9b832fb28b4de57bf5e53685d31606fc45f9d7c143"
+  },
+  {
+    "path": "Климат/Вентиляция/eAirMD.cpp",
+    "category": "Климат",
+    "description": "eAirMD",
+    "tag": "import-script",
+    "size": 1366,
+    "sha256": "e03800a3037648f5b295bbf797c3103b7c22089023471b81c45e010ad2781e5d"
+  },
+  {
+    "path": "Климат/Вентиляция/Komfovent C5 - 2024.c",
+    "category": "Климат",
+    "description": "Komfovent C5 br 19200 EP stop 1.0 - 2024",
+    "tag": "import-script",
+    "size": 3417,
+    "sha256": "5d15e96d1dba41bd343599f0ebf20f1ea1a64d94a68a9cc539ada25c529028bd"
+  },
+  {
+    "path": "Климат/Вентиляция/Komfovent_C5_RS485.txt",
+    "category": "Климат",
+    "description": "Скрипт к вентиляции Komfovent C5 RS485",
+    "tag": "import-script",
+    "size": 6674,
+    "sha256": "4eb303bce06302a1ccc70a42db3f80be859835a9914f13d293c2493a2508ada6"
+  },
+  {
+    "path": "Климат/Вентиляция/KomfoventC61.c",
+    "category": "Климат",
+    "description": "Komfovent C6.1 br 19200 EP stop 1.0",
+    "tag": "import-script",
+    "size": 3636,
+    "sha256": "16183a602b3641983e157674b589cbf13fe4d7405b512f44bf0cbfeb7b5de5d3"
+  },
+  {
+    "path": "Климат/Вентиляция/Menerga_systemair.txt",
+    "category": "Климат",
+    "description": "Скрипт к вентиляции Menerga",
+    "tag": "import-script",
+    "size": 4943,
+    "sha256": "042cce113976f05e573448bd22431f28904c71d3a970b70eeecad4102591790f"
+  },
+  {
+    "path": "Климат/Вентиляция/MiniBox с режимами.cpp",
+    "category": "Климат",
+    "description": "Вентиляция ZenTeck br 9600 EP stop 1.0",
+    "tag": "import-script",
+    "size": 2438,
+    "sha256": "766f95920e479be9cdd737163c3fd8c5c93108d5efe9c2b1ee63cff3d2952b3f"
+  },
+  {
+    "path": "Климат/Вентиляция/MiniBox.cpp",
+    "category": "Климат",
+    "description": "Вентиляция ZenTeck-Minibox br 9600 EP stop 1.0",
+    "tag": "import-script",
+    "size": 2310,
+    "sha256": "cce40f0e053901b2511ff7f9a834fce71090a1cc06c7c286e0576a6be65497b8"
+  },
+  {
+    "path": "Климат/Вентиляция/Nova-600-EC.cpp",
+    "category": "Климат",
+    "description": "Nova-600-EC",
+    "tag": "import-script",
+    "size": 5563,
+    "sha256": "384adfbc7d9352fd126c37ecf0ff9a172ecaf3de929dff061cdf896949294f49"
+  },
+  {
+    "path": "Климат/Вентиляция/Oazis_GTC_v1.cpp",
+    "category": "Климат",
+    "description": "Оазис",
+    "tag": "import-script",
+    "size": 3301,
+    "sha256": "eac663cadf907ef553bd5a09e96af5aefe65f0fbd87f25a9adef11fdb03b3020"
+  },
+  {
+    "path": "Климат/Вентиляция/Oazis_GTC_v2.cpp",
+    "category": "Климат",
+    "description": "Оазис_GTC",
+    "tag": "import-script",
+    "size": 3415,
+    "sha256": "08a291635fad851fc3abd5491c6e196fdc49071e1c689dccfffa1ff75497aadd"
+  },
+  {
+    "path": "Климат/Вентиляция/Oazisv5.cpp",
+    "category": "Климат",
+    "description": "Оазис 5",
+    "tag": "import-script",
+    "size": 3210,
+    "sha256": "0dd4a7a0c7f2e6480b4fe0ee68a07a36aacbd4902044389303a7e5dca1386975"
+  },
+  {
+    "path": "Климат/Вентиляция/royal clima soffio uno.cpp",
+    "category": "Климат",
+    "description": "Soffio Uno",
+    "tag": "import-script",
+    "size": 3496,
+    "sha256": "ee4c9d21e970530df6561ffb0b9d68fa1491e2f1bfb339aa959062cd2d71a0a4"
+  },
+  {
+    "path": "Климат/Вентиляция/ROYAL_Clima_RCV.c",
+    "category": "Климат",
+    "description": "ROYAL Clima RCV br 9600 stop 1.0",
+    "tag": "import-script",
+    "size": 6806,
+    "sha256": "a3ad9005a410915a3b9203b4d3535bcba6ddf8719c7bb5335a770e9f697d689d"
+  },
+  {
+    "path": "Климат/Вентиляция/Salda-soglasie.cpp",
+    "category": "Климат",
+    "description": "Salda br 19200 EP stop 1.0",
+    "tag": "import-script",
+    "size": 1494,
+    "sha256": "e5fe0c88741c29e4622cbfb2a6fa02770c2092008389ff50bef5e6636be12939"
+  },
+  {
+    "path": "Климат/Вентиляция/Salda.cpp",
+    "category": "Климат",
+    "description": "Salda",
+    "tag": "item",
+    "size": 645,
+    "sha256": "7875c7611f7c777a03449114f6924313069ab92d79d6a0a07f62cc2bd7712eb9"
+  },
+  {
+    "path": "Климат/Вентиляция/VentBox.cpp",
+    "category": "Климат",
+    "description": "ВeнтБокс",
+    "tag": "import-script",
+    "size": 1961,
+    "sha256": "78195fb4ec63ceedfa07c702f46eb02bad92c087b511553f071ebc2f9259d758"
+  },
+  {
+    "path": "Климат/Вентиляция/Zenit-Турков.cpp",
+    "category": "Климат",
+    "description": "Вентиляция Турков-Zenit",
+    "tag": "import-script",
+    "size": 2313,
+    "sha256": "ced46c1e4b62f3200a112743e28c45d4a46a0449b318b0d3d8f31c8c251899a1"
+  },
+  {
+    "path": "Климат/Вентиляция/ZenTec.cpp",
+    "category": "Климат",
+    "description": "Вентиляция ZenTeck br 9600 EP stop 1.0",
+    "tag": "import-script",
+    "size": 2261,
+    "sha256": "22cb48edfb4cc5acc11903a49bcbe9b056152d1e0197d9e8de143057400fe5d9"
+  },
+  {
+    "path": "Климат/Вентиляция/Оазис_GTC для 2х установок.c",
+    "category": "Климат",
+    "description": "Оазис_GTC",
+    "tag": "import-script",
+    "size": 6535,
+    "sha256": "8e2c8e532eb9a2e468afea381f9cd2ac9bb48996ceb5ddbf5d50f579205d8e37"
+  },
+  {
+    "path": "Климат/Вентиляция/Скорость вентиляции по CO2 простой.cpp",
+    "category": "Климат",
+    "description": "Скорости вентиляции по CO2",
+    "tag": "item",
+    "size": 1987,
+    "sha256": "9781fa997654729924331b118567203274f13d0ec382cf4800eca3a1d0928cbb"
+  },
+  {
+    "path": "Климат/Вентиляция/Скорость вентиляции по CO2 с интервалами.cpp",
+    "category": "Климат",
+    "description": "Авто СО2",
+    "tag": "item",
+    "size": 2913,
+    "sha256": "4c3e1e0d84801afe1d5b341a7d1d9deac567f8f28e6d30afa1835b187f03db11"
+  },
+  {
+    "path": "Климат/Вентиляция/Турков-Zenit NEW CAPSULE.cpp",
+    "category": "Климат",
+    "description": "Вентиляция Турков-Zenit NEW CAPSULE br 9600",
+    "tag": "import-script",
+    "size": 2262,
+    "sha256": "584f20a40ef48b3ab4d9de904ce416ce60181e06b6f2a42a98eca3fb30716938"
+  },
+  {
+    "path": "Климат/Вытяжка/Вытяжка 2 скорости.c",
+    "category": "Климат",
+    "description": "Вытяжка",
+    "tag": "import-script",
+    "size": 893,
+    "sha256": "47771ebb745fdb5538f609fc8e451a85a0b37bba0e90e87672e68c9c8007364f"
+  },
+  {
+    "path": "Климат/Вытяжка/Вытяжка RHX с CO2 3 скорости.cpp",
+    "category": "Климат",
+    "description": "Вытяжка",
+    "tag": "import-script",
+    "size": 1791,
+    "sha256": "8b4aba298894a36aee378750bcb5187801e39f138dfc6d18d8032600d27c3fa4"
+  },
+  {
+    "path": "Климат/Климат Лайф Кутузовский.cpp",
+    "category": "Климат",
+    "description": "Климат",
+    "tag": "import-script",
+    "size": 2422,
+    "sha256": "43f91abaa92314d6fd5c6dfcc97fe986ac3987454498624581ba331490f0b13c"
+  },
+  {
+    "path": "Климат/Климат общий.cpp",
+    "category": "Климат",
+    "description": "Климат",
+    "tag": "import-script",
+    "size": 3605,
+    "sha256": "42de8ddd3ed14c435e2f74ae1b741f9a7a2caea3921486b7e70b5c04f96e796c"
+  },
+  {
+    "path": "Климат/Климат-Узбекистан.cpp",
+    "category": "Климат",
+    "description": "Климат",
+    "tag": "import-script",
+    "size": 2485,
+    "sha256": "779dd6448b8a25c4a0afa4d1d7dc0cc6ae0e8acd121b102d3cda7904b6d7d15a"
+  },
+  {
+    "path": "Климат/Климат-упрощенный без улицы.cpp",
+    "category": "Климат",
+    "description": "Климат",
+    "tag": "import-script",
+    "size": 1942,
+    "sha256": "f7b9cf6206182bfc8f9f3739d858ec1c52056c7e0205d89920449424ca6bfef7"
+  },
+  {
+    "path": "Климат/Кондиционер к геркону.cpp",
+    "category": "Климат",
+    "description": "Контактор-геркон",
+    "tag": "import-script",
+    "size": 935,
+    "sha256": "3f22295b47c68520f7c213938197892da68263d445cb178152e8dbdd23a89d88"
+  },
+  {
+    "path": "Климат/Кондиционеры/Задача температуры кнопкой.c",
+    "category": "Климат",
+    "description": "Климат 21",
+    "tag": "item",
+    "size": 1488,
+    "sha256": "bdd48d2d984484b0602436084ae5fc321c90c5eddfc195dc736601d1dbdaef89"
+  },
+  {
+    "path": "Климат/Кондиционеры/Кондиционер по нашему датчику.cpp",
+    "category": "Климат",
+    "description": "Климат",
+    "tag": "import-script",
+    "size": 1276,
+    "sha256": "e0455196efc6b0cf51b8c2433d91014d8c5c05b8ec1cf1e9934c75d0e6d43c8c"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/123_iniversal.c",
+    "category": "Климат",
+    "description": "Скрипт для пульта 123",
+    "tag": "import-script",
+    "size": 5665,
+    "sha256": "6a4f289916d2d9ac451a0ee2628581974e737e7180c67176bff5abf19a3f2420"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/190_AUX.c",
+    "category": "Климат",
+    "description": "AUX пульт 190",
+    "tag": "import-script",
+    "size": 3791,
+    "sha256": "0757a93214fb7447bf260ff6bb81751cc6f66845efe49522cd2e56f554348581"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/235_Hisense.cpp",
+    "category": "Климат",
+    "description": "Скрипт к пульту Hisense",
+    "tag": "import-script",
+    "size": 4987,
+    "sha256": "fe76686f9baf7022b9f0cb2ca11db95004ef260b82399db87c64d290790b3844"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/244_Hisense.cpp",
+    "category": "Климат",
+    "description": "Скрипт для кондиционера HISENSE",
+    "tag": "import-script",
+    "size": 1383,
+    "sha256": "71db4d4658433296ec5e1995868936e5735349b72cf1054a25a8fcaccc0f626a"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/244_Hisense_new.cpp",
+    "category": "Климат",
+    "description": "Скрипт для кондиционера HISENSE",
+    "tag": "import-script",
+    "size": 2151,
+    "sha256": "cb4d3dbc6175820e8365ff1d3321445414d78380ea1ba2fbe014313d032327f3"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/31_GREE.c",
+    "category": "Климат",
+    "description": "Скрипт для пульта Cond_031",
+    "tag": "import-script",
+    "size": 3263,
+    "sha256": "f616e0589990ab2bc6de7972de6a6c25b864c3535bf8fcb33303fd94148331d1"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/33_Hokkaido.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта 33",
+    "tag": "import-script",
+    "size": 5443,
+    "sha256": "38d9ae4b10fbb998ebde45306bbbb7ef4da5c983e126fb281f26c5873abbb3c0"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/602_lg.c",
+    "category": "Климат",
+    "description": "Скрипт к пульту LG",
+    "tag": "import-script",
+    "size": 2153,
+    "sha256": "663f2698c81ff89fef316ee26b00f3fa43011163d720ffee8c71a34ae6b07c5e"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/635_Hokkaido.c",
+    "category": "Климат",
+    "description": "Скрипт для пульта 635, Холод все скорости",
+    "tag": "import-script",
+    "size": 13127,
+    "sha256": "79191a6ca395d4dba99019689776b763a5adc8337066e463f261a9a68ea4538e"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/717_Universal(Fujitsu_ASYG09LLCE-R).txt",
+    "category": "Климат",
+    "description": "Скрипт к пульту Fujitsu",
+    "tag": "import-script",
+    "size": 1180,
+    "sha256": "8e4bc440bbc7326bbc334beea36d8cd2a000fd7c58c2cdb46094bc1657444b9d"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/926_Electrolux.cpp",
+    "category": "Климат",
+    "description": "Скрипт к пульту Electrolux YACIFBI",
+    "tag": "import-script",
+    "size": 2174,
+    "sha256": "693d38c98c12d30f603abf8685b8908d4699b064508cadf96b5a60b7d6092097"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/932_Kentatsu.cpp",
+    "category": "Климат",
+    "description": "Скрипт для пульта 932_Universal",
+    "tag": "import-script",
+    "size": 4762,
+    "sha256": "669f06b9c32ddaafe783daac4e67351d216d2c100f2043e84f953cf0e61e0797"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/959_Dantex.cpp",
+    "category": "Климат",
+    "description": "Скрипт для пульта Dantex",
+    "tag": "import-script",
+    "size": 4348,
+    "sha256": "057bf91bdf25a3ed56886b4a0a7022ad8eb615803e78e7a6413401c54b62ed48"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/AC_IR_DAIKIN_ARC466A33.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 16880,
+    "sha256": "8c7540c2262dbc71380a6089d2446fc6a81fbf91fa99f13cb45b2c8c403b0d0f"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/AC_IR_Daikin_ARC466A9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC466A9",
+    "tag": "import-script",
+    "size": 15016,
+    "sha256": "bf99d8aadbccd031da84d8d73878d34476c468c84a94e26b9bceaae72e47ba79"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/AC_IR_Daikin_ARC477A1.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта Daikin_ARC477A1",
+    "tag": "import-script",
+    "size": 1666,
+    "sha256": "7c7e000fb52304e9d7b10af2b6cbd8343b70d749445918525f60f0cf764e8db6"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond-DAIKIN-BRC4C154_cm9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN BRC4C154",
+    "tag": "import-script",
+    "size": 2383,
+    "sha256": "b45aad3ea35268185872eb08e761395c7d841d8ebb81dc3989f4c77292e84425"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond-Daikin-BRC4C158.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC433B69",
+    "tag": "import-script",
+    "size": 1583,
+    "sha256": "b7a7d6a2564bc6e5356624c3905b742cfb9e8728dca5bdf19d375a5fa4251116"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_Daikin_APGS02_cm9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта Daikin_APGS02",
+    "tag": "import-script",
+    "size": 1603,
+    "sha256": "511a5aa4d1ae1be30295ad2a258e47d418968568cd1155bb6b5e60ad9f9336c6"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_Daikin_ARC433A87_cm9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта Daikin_ARC433A87",
+    "tag": "import-script",
+    "size": 1594,
+    "sha256": "2b84990e595382e3894f5b4fe9f78c5bdd56ca7da1b739ee5acc04fb64a0d7a2"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_DAIKIN_ARC433B69 (Юля, пер. Банный).txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC433B69",
+    "tag": "import-script",
+    "size": 1505,
+    "sha256": "91466f36aa58e53796a539b0356c15c3500acf7d2cdb8c9bc4dca93d846f37a6"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_daikin_arc433b69 Андрей.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 1383,
+    "sha256": "6dc66c7d1d01fa481147a7c99415937874644de41e0918f47eafe4ed0aedb994"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_DAIKIN_ARC433B69.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC433B69",
+    "tag": "import-script",
+    "size": 1505,
+    "sha256": "9d759cb43b09b67f6b993afd443addc213a616bf0e5714bca069e9c910052158"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_daikin_arc433b69_CM9.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 1378,
+    "sha256": "e724d2a3bad97cb9964a305335bf144154f7ecf09f8105ee7aa8ae9b1e559cc1"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_daikin_arc447a1.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 1422,
+    "sha256": "dd9d5b6e405360c1aefd0688ef2304b25cfd74f0a9e5ea3cc6d2696db66617a2"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_daikin_arc452a3 Андрей.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 1408,
+    "sha256": "be5f48671ad0690378fa1eb84c1377a644ede0c9987d8f7d14974ef27f2fa4ad"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_DAIKIN_ARC452A3.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC452A3",
+    "tag": "import-script",
+    "size": 1738,
+    "sha256": "2e2817ecc91e7ff5916620f5157b82216ba0aa939a5f664fd0883d854a65e211"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_DAIKIN_ARC452A5.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC452A5",
+    "tag": "import-script",
+    "size": 1846,
+    "sha256": "e72011b1a5e76675a0c5b99de27d16c60b9fca511af0eff2531775ce2a8adee8"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_DAIKIN_ARC466A1.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC466A1",
+    "tag": "import-script",
+    "size": 3690,
+    "sha256": "fdd253f71c5be1dbb65ff399816c8ddf2e753b2b303e4d612ccc79e6e4a9809e"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_daikin_arc466a6 Андрей.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 1008,
+    "sha256": "4cb0a0c27fff4de5d9ee07e7e672daff1393a350f474036379f422075bdf50cc"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_DAIKIN_ARC466A6 Киев.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC466A6",
+    "tag": "import-script",
+    "size": 1796,
+    "sha256": "ca0f52a70595a48f582147a8f04d5b89ac3f480cba42ab4988341262b73161b8"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_DAIKIN_ARC466A6.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта DAIKIN ARC466A6",
+    "tag": "import-script",
+    "size": 1796,
+    "sha256": "54d54e87a4f6add9712dcca332d912ded7453c89231251f5681368b0a16e9d0d"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_Daikin_ARC477A1_clean_fresh_cm9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта Daikin_ARC477A1",
+    "tag": "item",
+    "size": 2240,
+    "sha256": "ab32c334a45ff8a8c22a592ce382afe8e41176f00a9c0214687bcd8bce4e49a3"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/cond_DAIKIN_BRC4C158_CM9.txt",
+    "category": "Климат",
+    "description": "DAIKIN BRC4C158 под CM9",
+    "tag": "import-script",
+    "size": 1420,
+    "sha256": "7a43dde6f6899e124079872737f8a9218493f88dfb2d94a0dc94e3eba9b8bab6"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/daikin-arc452a3.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 1408,
+    "sha256": "be5f48671ad0690378fa1eb84c1377a644ede0c9987d8f7d14974ef27f2fa4ad"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/daikin-arc466a6.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 1008,
+    "sha256": "4cb0a0c27fff4de5d9ee07e7e672daff1393a350f474036379f422075bdf50cc"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/DAIKIN_UA/DAIKIN_ARC470A1_см9.txt",
+    "category": "Климат",
+    "description": "Скрипт к пульту DAIKIN",
+    "tag": "import-script",
+    "size": 1961,
+    "sha256": "dfe27bc314941922b3c7cd2d86f453b8348be7e135bc2f1ff1300b1cfc959495"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond-Mitsubishi-Electric-SG11D-CM9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта SG11D от кондиционера Mitsubishi Electric для CM9",
+    "tag": "import-script",
+    "size": 1819,
+    "sha256": "3237324524637f3b115490ac4f70e21a07bd45ea6d34ec7cbf77a2ff41f8d1b1"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond-Mitsubishi-Electric-SG11D_cm9.txt",
+    "category": "Климат",
+    "description": "Скрипт к пульту MITSUBISHI SG11D (cm9)",
+    "tag": "import-script",
+    "size": 2966,
+    "sha256": "09f74a7b555f773bd79cd329d8cc09148ced04547bed0bacebf6c32d0d1da50d"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond-Mitsubishi-Electric-SG13A_23C4_cm9.txt",
+    "category": "Климат",
+    "description": "Скрипт к пульту MITSUBISHI SG13A 23C4 (cm9)",
+    "tag": "import-script",
+    "size": 3050,
+    "sha256": "a59944859aa6c2731e098f47728c0d16ec52bb40c93e0ab082e70fd89849796c"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond-Mitsubishi-Electric-SG14D.txt",
+    "category": "Климат",
+    "description": "",
+    "tag": "",
+    "size": 3023,
+    "sha256": "f5f75745efc971bb7fbabf82b1ab5f7c177a2f231746485167279387447063e0"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond-Mitsubishi-PJA502A704AB.txt",
+    "category": "Климат",
+    "description": "Скрипт пульта кондиционера Mitsubishi PJA502A704AB",
+    "tag": "import-script",
+    "size": 2463,
+    "sha256": "243c270f3911db519a06f2a8496d65e5342b0e812211aac843a0f6663ac85d2d"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond-Mitsubishi-RKX502A001C_CM9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта Mitsubishi RKX502A001C",
+    "tag": "import-script",
+    "size": 1922,
+    "sha256": "74c4f1df5b1a2e602dfd25f43c757767a5ccf06b2fb1800e07dd7545ddba2cc3"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond-Mitsubishi-RLA502A001D_CM9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта Mitsubishi RKX502A001C",
+    "tag": "import-script",
+    "size": 1922,
+    "sha256": "74c4f1df5b1a2e602dfd25f43c757767a5ccf06b2fb1800e07dd7545ddba2cc3"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond_Mitsubishi_ELECTRIC 001CP T7WE10714_cm9.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта 001CP T7WE10714 от кондиционера Mitsubishi Electric",
+    "tag": "import-script",
+    "size": 1667,
+    "sha256": "4d4933e814d0a1bdeb74308318def72b7c4ea199f4eef2a5ea80291a2864bc29"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Mitsubishi_UA/cond_Mitsubishi_RLA502A700B_cm9(3).txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта MITSUBISHI RLA502A700B",
+    "tag": "import-script",
+    "size": 1644,
+    "sha256": "8b996e9a6783c480d097ebf551ae5b75b9c035a30d090a1e32827c728826a524"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Script_Haier.txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта Haier",
+    "tag": "import-script",
+    "size": 3200,
+    "sha256": "9616e12a02fb89e5606cd8f1261a8fd50952220389192e9fc2a283e2bebbbd19"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Script_RLA502A700S(Mitsubishi Heavy).txt",
+    "category": "Климат",
+    "description": "Скрипт для пульта RLA502A700S",
+    "tag": "import-script",
+    "size": 2362,
+    "sha256": "58d59de96027d6317f68e7ae9d10dcf8a6625c5f730fc64d0598b7f1ad458196"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Митсубиши 1 створка.cpp",
+    "category": "Климат",
+    "description": "Скрипт для пульта Mitsubishi TYPE SG15D 0838",
+    "tag": "import-script",
+    "size": 1561,
+    "sha256": "bfa7dcf85a965f3f18a87f1e1f17b91044e58dcb1e6b676bb7ca0272324fda0e"
+  },
+  {
+    "path": "Климат/Кондиционеры/Пульты ИК/Митсубиши 2 створки.cpp",
+    "category": "Климат",
+    "description": "Скрипт для пульта Mitsubishi TYPE XG16A 31A7 ",
+    "tag": "import-script",
+    "size": 1552,
+    "sha256": "78a85879e180fcdfaf02508806cead0cc185148017e2dcf5b36f212a766678cc"
+  },
+  {
+    "path": "Климат/Кондиционеры/Таймер выключения.cpp",
+    "category": "Климат",
+    "description": "Таймер",
+    "tag": "item",
+    "size": 3116,
+    "sha256": "fa1304fd4347b12bec7700a4a7bc4b0aadd2a68839dc3292f175573f114ff13c"
+  },
+  {
+    "path": "Климат/Кондиционеры/ФанкойлRHX 2 скорости.cpp",
+    "category": "Климат",
+    "description": "Фанкойлы сухой контакт 2 скорости",
+    "tag": "import-script",
+    "size": 5140,
+    "sha256": "75d3d5836f2b1da9ddb971da95cfe1f152f1a8d8c1ba573d51b44591e5c089f8"
+  },
+  {
+    "path": "Климат/Кондиционеры/ФанкойлRHX 3 скорости и 1 клапан.cpp",
+    "category": "Климат",
+    "description": "Фанкойлы 3 скорости охлаждение",
+    "tag": "import-script",
+    "size": 4302,
+    "sha256": "70febd53a383d0d5e608f8d9d9f694d9d43c4c2ed9420d27352dae77c583d82e"
+  },
+  {
+    "path": "Климат/Кондиционеры/ФанкойлRHX 3 скорости нагрев холод вентиляция.txt",
+    "category": "Климат",
+    "description": "Фанкойлы сухой контакт 3 скорости 3 режима",
+    "tag": "import-script",
+    "size": 4329,
+    "sha256": "c145704195ee09f3f9f5ee3352db7a0b83cefcd83ea61a80a22cb9e70d9c9f5a"
+  },
+  {
+    "path": "Климат/Кондиционеры/ФанкойлRHX 3 скорости_legacy.cpp",
+    "category": "Климат",
+    "description": "Фанкойлы сухой контакт",
+    "tag": "import-script",
+    "size": 5633,
+    "sha256": "f9d62f12da5bb32f0862921bb368ab97c158ce89c82e0af26e62988484516d31"
+  },
+  {
+    "path": "Климат/Кондиционеры/ФанкойлRHX 3 только скорости.cpp",
+    "category": "Климат",
+    "description": "Фанкойлы сухой контакт",
+    "tag": "import-script",
+    "size": 3299,
+    "sha256": "e7afd34d2851d8cc164280ef09f9f5d5deb69af735b29f2633a2d99107dac368"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Ballu BLC MB 20Y.cpp",
+    "category": "Климат",
+    "description": "Ballu BLC MB 20Y",
+    "tag": "import-script",
+    "size": 8729,
+    "sha256": "d42d3cb9caff53b8e6e2f1f6a09bf7563126a21ef4856c4b4ea38b8bf3d057d9"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/CoolMaster.cpp",
+    "category": "Климат",
+    "description": "Кулмастер",
+    "tag": "import-script",
+    "size": 8422,
+    "sha256": "b18f5b5131c1a90d322de2467dda81ba27dc9af8911bfe2f2305528d82503220"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Dantex9кондиционеров.cpp",
+    "category": "Климат",
+    "description": "dantex шлюз",
+    "tag": "import-script",
+    "size": 10437,
+    "sha256": "f7d9d3a6135e9aa581cc0dcb0e9c7e50ce87a09bb47ba490b9e999856a302338"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/fujitsu UTY-VMSX.cpp",
+    "category": "Климат",
+    "description": "UTY-VMSX",
+    "tag": "import-script",
+    "size": 6092,
+    "sha256": "5c41c77c5e5f97119baa1e98182c98485074bea04cc86f4914fd4779d2f6bff8"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Gree U-Match Inverter.cpp",
+    "category": "Климат",
+    "description": "Gree U-Match Inverter",
+    "tag": "import-script",
+    "size": 3223,
+    "sha256": "35971c7ecfa21736b461e27fe107d71697d3df625b6a582622686e2ebfb368bf"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Haier HA-MA164AD.cpp",
+    "category": "Климат",
+    "description": "HA-MA164AD настройки RS br 9600 stop 1.0",
+    "tag": "import-script",
+    "size": 7884,
+    "sha256": "ecc0d49a60eb726b58be385036c5a114b3d446c29276b419dbce4eaa5c8ae6fd"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Haier YCJ-A002.cpp",
+    "category": "Климат",
+    "description": "Haier YCJ-A002",
+    "tag": "import-script",
+    "size": 8059,
+    "sha256": "3b1ea928a4576a0d1f6d9a62f3a88797f37d89157c3b3e6203d9b4933c5f9928"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Hisense B544(E).c",
+    "category": "Климат",
+    "description": "Hisense B544(E)",
+    "tag": "import-script",
+    "size": 9107,
+    "sha256": "287e223a84a338e09818d5f93e2db31eb4b89bb548dc691b7a3c5f392562e0f7"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Hisense HCPC-H2M1C.cpp",
+    "category": "Климат",
+    "description": "HCPC-H2M1C настройки RS br 9600 stop 1.0",
+    "tag": "import-script",
+    "size": 6300,
+    "sha256": "4d37f552e36c577030840e1258808c14ec3de5c652654757d4c9fea9cfe1b384"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Intesis FJ-RC-MBS-1.cpp",
+    "category": "Климат",
+    "description": "Скрипт для кондиционера Intesis FJ-RC-MBS-1",
+    "tag": "import-script",
+    "size": 9550,
+    "sha256": "a618f8508fbcac2c8e828e8bbac92daa0da203afeeea0618e6cffad29a70cdaa"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/intesis for 13.cpp",
+    "category": "Климат",
+    "description": "Intesis настройки RS br 9600 stop 1.0",
+    "tag": "import-script",
+    "size": 16150,
+    "sha256": "cce2721c9dc169c2f7656a828181c0028092f538cee7f154eaf27aaeebd173be"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/intesis for 6.cpp",
+    "category": "Климат",
+    "description": "Intesis настройки RS br 9600 stop 1.0",
+    "tag": "import-script",
+    "size": 12914,
+    "sha256": "c01f72e942988bb90f85fff9467978d1539ae82013ddbedce5069c0adaca4b84"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/intesis for 7.cpp",
+    "category": "Климат",
+    "description": "Intesis настройки RS br 9600 stop 1.0",
+    "tag": "import-script",
+    "size": 10236,
+    "sha256": "583a2e71470c4af92e9da93865690f429a313a3f0ebd0b1cda02b9994b0ceac3"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Intesis-fujitsu(INMBSFGL016O000).cpp",
+    "category": "Климат",
+    "description": "INMBSFGL016O000",
+    "tag": "import-script",
+    "size": 6562,
+    "sha256": "a62de9438cc211466660da65f3a6c4cfb077fae094f8caa6a33071cd08765463"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/MD-CCM18A.c",
+    "category": "Климат",
+    "description": "MD-CCM18A/N(A) br 9600 stop 1.0",
+    "tag": "import-script",
+    "size": 7275,
+    "sha256": "cb8a71873f500125922ddf1da28dd2d0546f0b8e8319ef74779007d6f85caea4"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/ONOKOM AUX-1-MB-B.cpp",
+    "category": "Климат",
+    "description": "ONOKOM AUX-2MB-B br 9600 stop 2.0",
+    "tag": "import-script",
+    "size": 8697,
+    "sha256": "2a88e2ea49e12dc3a04fc8d96ed3b86552b3bdc4eaf2d9f81721b85ef796a40b"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Onokom hr-1-mb-b.c",
+    "category": "Климат",
+    "description": "Onokom hr-1-mb-b",
+    "tag": "import-script",
+    "size": 7028,
+    "sha256": "fc50c49b05606ca8825b59d7eda54f87d1284536d92bb68a7747565b63eaa86d"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Onokom me-1-mb-b.c",
+    "category": "Климат",
+    "description": "Onokom me-1-mb-b",
+    "tag": "import-script",
+    "size": 8625,
+    "sha256": "12a3a597b9db6da70a20b96163afa6f9c2e0b2f22dcff58587f4886d4bfcfcf9"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/ONOKOM MH-2MB-B.cpp",
+    "category": "Климат",
+    "description": "ONOKOM MH-2MB-B br  stop 2.0",
+    "tag": "import-script",
+    "size": 7123,
+    "sha256": "108bb109f04eec110417c9632b323dfdd31687c0db9208a7304ed884c0620cd0"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/RTD-NET.c",
+    "category": "Климат",
+    "description": "Скрипт управления платой RTD-NET Daikin по RS485 (добавляет 5 кондиционеров, ненужные потом удалить вручную) (настройки RS485: 9600, stop 1, no parity)",
+    "tag": "import-script",
+    "size": 6015,
+    "sha256": "3d0058a47083ffffe13d1e53ee4230bfec1e80bb17d2c5a586487e3f56cbed16"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Шлюз Hitachi HC-A(8-64)MB HC-A64NET.cpp",
+    "category": "Климат",
+    "description": "Intesis настройки RS br 9600 stop 1.0",
+    "tag": "import-script",
+    "size": 15543,
+    "sha256": "103f824b9f4016628b33bd227a7247f058df8509a0cc401f1981b29600fb2f7a"
+  },
+  {
+    "path": "Климат/Кондиционеры/Шлюзы RS485/Шлюз intesis Согласие.cpp",
+    "category": "Климат",
+    "description": "INMBSMIT050C000",
+    "tag": "import-script",
+    "size": 4895,
+    "sha256": "c27a389d32c3dce5caa66942cb0cb588f79b1532130be2bfbabaefc6de47e8f7"
+  },
+  {
+    "path": "Климат/Общий кондей для кондеев по RS.cpp",
+    "category": "Климат",
+    "description": "Все кондеи RS",
+    "tag": "import-script",
+    "size": 3795,
+    "sha256": "d3fb49ac96e9d13b483a7fda25c720c9a860c028eccddbd92106e7edc000bd9e"
+  },
+  {
+    "path": "Климат/Общий кондиционер(Авто).cpp",
+    "category": "Климат",
+    "description": "Общий климат",
+    "tag": "import-script",
+    "size": 3747,
+    "sha256": "a49a77c588fd5b8d16c2031165ab3e30ed8cdb9eac7c9ae3013456664c1b6ae7"
+  },
+  {
+    "path": "Климат/Отопление с вентилятором PID.cpp",
+    "category": "Климат",
+    "description": "ПИД",
+    "tag": "import-script",
+    "size": 1909,
+    "sha256": "84c79d02d9f1f83f4d75c21be156c6bb2b4ea02526fa5ed34c7885a80d80686c"
+  },
+  {
+    "path": "Климат/Отопление/Вентилятор+отопление с возможностью отключения.c",
+    "category": "Климат",
+    "description": "Отопление со скоростями",
+    "tag": "item",
+    "size": 1196,
+    "sha256": "143ab60c352d77ba7dad423b20ab0cc6b8dc2b866e1da9e289fd137d941e0e13"
+  },
+  {
+    "path": "Климат/Отопление/Объединение отоплений.txt",
+    "category": "Климат",
+    "description": "Отопление",
+    "tag": "import-script",
+    "size": 543,
+    "sha256": "6a5b69a6d36431d38f946464b257595e0ad93a9a9cfcb633cdb3e1c97358ed06"
+  },
+  {
+    "path": "Климат/Отопление/Отопление к кнопкам.cpp",
+    "category": "Климат",
+    "description": "Отопление",
+    "tag": "import-script",
+    "size": 880,
+    "sha256": "a2a5dd98ec22c44d4b47bf4e4201733002983fe7a08009b9e3e4a96ab89cee8d"
+  },
+  {
+    "path": "Климат/Отопление/Отопление+1 скорость.cpp",
+    "category": "Климат",
+    "description": "Отопление и 1 скорость",
+    "tag": "item",
+    "size": 1601,
+    "sha256": "76ba419d0516c618fe6b32247be8c3de1781d4eca539c0b21c6a074742ca2c0f"
+  },
+  {
+    "path": "Климат/Отопление/Отопление+Диммер.cpp",
+    "category": "Климат",
+    "description": "Отопление со скоростями",
+    "tag": "import-script",
+    "size": 1095,
+    "sha256": "3362cb5ae9b5ed0aa31313eb8ebb1356b8db763abbfea9e860c55b37d8057ffa"
+  },
+  {
+    "path": "Климат/Скорости по CO2.c",
+    "category": "Климат",
+    "description": "Автоматизация скорости вентиляции по СО2",
+    "tag": "item",
+    "size": 2024,
+    "sha256": "f58ce9722624b0fe9f20426726074f22cc800534eac05e75dde2c3a20f236120"
+  },
+  {
+    "path": "Климат/Увлажнение/Carel с вкл-выкл.cpp",
+    "category": "Климат",
+    "description": "Carel",
+    "tag": "import-script",
+    "size": 1722,
+    "sha256": "1eedc1f798a9996bedc111ffc31ab35790e202d93e2e5aadd1163ad93dbc3071"
+  },
+  {
+    "path": "Климат/Увлажнение/Carel_без выключения.cpp",
+    "category": "Климат",
+    "description": "Carel",
+    "tag": "import-script",
+    "size": 1268,
+    "sha256": "60ed63ff35db9c55c45c326e90aae925709697ad50c97573e2cdb70c39aed848"
+  },
+  {
+    "path": "Климат/Увлажнение/Диммер в кондиционер.cpp",
+    "category": "Климат",
+    "description": "Диммер в кондиционер",
+    "tag": "import-script",
+    "size": 1152,
+    "sha256": "64605535551e8fbfabca07f4d6554966daa26c7dec1a052ca3ef796570be9c4b"
+  },
+  {
+    "path": "Климат/Увлажнение/Фарсунки.cpp",
+    "category": "Климат",
+    "description": "Чудо увлажнители",
+    "tag": "import-script",
+    "size": 4370,
+    "sha256": "a1871783ca2984fa48dd07dd6f2b6e7e2dbc6d4efdd2018082c5f3f28385744d"
+  },
+  {
+    "path": "Климат/Увлажнение/Фарсуночный увлажнитель.txt",
+    "category": "Климат",
+    "description": "Чудо увлажнители",
+    "tag": "import-script",
+    "size": 4433,
+    "sha256": "ca539df88d2d3ca344a9109a1c430d448b3391e4b1919886c35f007104200640"
+  },
+  {
+    "path": "Климат/Фрамуги по СО2.c",
+    "category": "Климат",
+    "description": "Фрамуга по CO2",
+    "tag": "item",
+    "size": 1077,
+    "sha256": "06406459ed7f01bfee7edf669feb36d72cedc45cd3a527fe14a63203fdeb417e"
+  },
+  {
+    "path": "Медиаточки/AC3/Radio_dimmer_volume.txt",
+    "category": "Медиаточки",
+    "description": "Радио по диммеру",
+    "tag": "import-script",
+    "size": 949,
+    "sha256": "b267ff2e20d84d87f6dede182ee38caef36b51ff606fb4c9060e447679e30bdf"
+  },
+  {
+    "path": "Медиаточки/AC3/readme.md",
+    "category": "Медиаточки",
+    "description": "",
+    "tag": "",
+    "size": 617,
+    "sha256": "e91bddd7acb7ea010ffbe04b6be6433744c110ac4e3df65e9b14cf46ff3a1213"
+  },
+  {
+    "path": "Медиаточки/rebootAC2/Omega/readme.txt",
+    "category": "Медиаточки",
+    "description": "",
+    "tag": "",
+    "size": 501,
+    "sha256": "6f1ac4bbe7679f791dad848f15fe118d751142926cc8fdb7d7ec8412e27bf1a5"
+  },
+  {
+    "path": "Медиаточки/rebootAC2/Omega/Скрипт на Micro Cuarm5.txt",
+    "category": "Медиаточки",
+    "description": "Reboot AC2",
+    "tag": "item",
+    "size": 322,
+    "sha256": "7b9d972e5e3cb16e90a402557686fe10fc6dad90f94eec3299669d6a55300900"
+  },
+  {
+    "path": "Медиаточки/usb AC-2.txt",
+    "category": "Медиаточки",
+    "description": "ID медиаточка",
+    "tag": "item",
+    "size": 342,
+    "sha256": "10d1d936a39e05cc76e3654a0b02b0f4e6c61cd3cbc4c7dcfcd60bd0a9a5d27c"
+  },
+  {
+    "path": "Медиаточки/Громкость диммером.txt",
+    "category": "Медиаточки",
+    "description": "Введите ID медиаточки",
+    "tag": "import-script",
+    "size": 937,
+    "sha256": "de5ee46f252021c319e054a5877de075ce7fb0b509cab8c05758b5cbe953e4de"
+  },
+  {
+    "path": "Медиаточки/Объединение-разъединение/Объединение-разъединение.cpp",
+    "category": "Медиаточки",
+    "description": "Точки объеденить-разъединить",
+    "tag": "item",
+    "size": 437,
+    "sha256": "becee5561249f4f4dbaecd6704ea106dcd998ce0a1292ff6660e29ec076756af"
+  },
+  {
+    "path": "Медиаточки/Переключение/AC3MODES.cpp",
+    "category": "Медиаточки",
+    "description": "AC3-rezhimi",
+    "tag": "item",
+    "size": 986,
+    "sha256": "2b7edd1f70a65f54d7f610a8f6f354edf6192ab641abb13e0e9ac177bc15ecea"
+  },
+  {
+    "path": "Медиаточки/Радио в туалет.cpp",
+    "category": "Медиаточки",
+    "description": "Радио",
+    "tag": "item",
+    "size": 925,
+    "sha256": "717cdb30fd8e337617bb6fba9f29df17f4e46bfec6e130a47d183894afbeb0d2"
+  },
+  {
+    "path": "Общее/lvlAlarm.c",
+    "category": "Общее",
+    "description": "Оповещения от датчиков",
+    "tag": "item",
+    "size": 3466,
+    "sha256": "eb7f530d2e8841386abf61adb73f52fae5133d1ee01b677db5afd2c13acb5047"
+  },
+  {
+    "path": "Общее/Кино.cpp",
+    "category": "Общее",
+    "description": "Кино",
+    "tag": "item",
+    "size": 5280,
+    "sha256": "08017354b5f8d7db071c67a2a69954b892ea4b03dc8c584e03b47433b47e221d"
+  },
+  {
+    "path": "Общее/Клапан газовый + датчик.cpp",
+    "category": "Общее",
+    "description": "Перекрытие Метана",
+    "tag": "item",
+    "size": 1494,
+    "sha256": "f52f9ca4779d7c52a3565048810ba271d709a713f6d397fbec60ae6c783c07ae"
+  },
+  {
+    "path": "Общее/Отпуск.txt",
+    "category": "Общее",
+    "description": "Устройство",
+    "tag": "item",
+    "size": 18929,
+    "sha256": "842ee5f6fdbc7b28474aabec7eb475599d6321be92c529f5868408d74c773f3e"
+  },
+  {
+    "path": "Общее/Сохранения сенсора-режима в постоянную память cm10.c",
+    "category": "Общее",
+    "description": "Режимы",
+    "tag": "import-script",
+    "size": 1267,
+    "sha256": "eee1ceb03967265edcb12457949986aa424db1da1f396ae660f1b9b913959b48"
+  },
+  {
+    "path": "Общее/Универсальная схема.cpp",
+    "category": "Общее",
+    "description": "Световая схема",
+    "tag": "item",
+    "size": 21071,
+    "sha256": "a0257906e3f4bad68eabbe60385cf559e9c4fc7ad0e1558dd0d3f2776e9e6262"
+  },
+  {
+    "path": "Общее/Шаблон под сценарий с RS.cpp",
+    "category": "Общее",
+    "description": "Зима",
+    "tag": "item",
+    "size": 3451,
+    "sha256": "1d688fb61676e2a787c561dddaf6dd979b1bbd8a62a1f4579d77a213c877ef91"
+  },
+  {
+    "path": "Освещение/1 блок питания - много диммеров.cpp",
+    "category": "Освещение",
+    "description": "Диммеры по БП",
+    "tag": "import-script",
+    "size": 2078,
+    "sha256": "1e71ab8a81b2a018986cd747356c3a7c2584f9ab8bde5686d4b61fb0ce4439f0"
+  },
+  {
+    "path": "Освещение/BigDali/for13.cpp",
+    "category": "Освещение",
+    "description": "DALI",
+    "tag": "import-script",
+    "size": 7089,
+    "sha256": "b1209affb6ff5c4c232766702540b868b59bb8e247aa4be43e400a124865fe5a"
+  },
+  {
+    "path": "Освещение/BigDali/for6.cpp",
+    "category": "Освещение",
+    "description": "DALI",
+    "tag": "import-script",
+    "size": 3841,
+    "sha256": "7d749cab73a1e9af1afbae62e8391c9efc0e160faf1a4260b8c7332bae3a955a"
+  },
+  {
+    "path": "Освещение/DimmerRS485/dimmer-1.cpp",
+    "category": "Освещение",
+    "description": "Диммер MimiSmart",
+    "tag": "import-script",
+    "size": 1630,
+    "sha256": "0c776dbfdd49a44b34fc70aef761a9eacfa2c2e6d2f6a01660a68379cb06f57e"
+  },
+  {
+    "path": "Освещение/DimmerRS485/dimmers-2.cpp",
+    "category": "Освещение",
+    "description": "Диммер MimiSmart",
+    "tag": "import-script",
+    "size": 2716,
+    "sha256": "926b9a0b5c7be2099fe8f93ea1190e84d9b50f40671a7b61511fcb653a40c5cc"
+  },
+  {
+    "path": "Освещение/DimmerRS485/dimmers-3.cpp",
+    "category": "Освещение",
+    "description": "Диммер MimiSmart",
+    "tag": "import-script",
+    "size": 3782,
+    "sha256": "e94a9321df042381a4ecd95a86fbee8472d687fa79fe698cddfd823ed1c952f8"
+  },
+  {
+    "path": "Освещение/DimmerRS485/dimmers-4.cpp",
+    "category": "Освещение",
+    "description": "Диммер MimiSmart",
+    "tag": "import-script",
+    "size": 4812,
+    "sha256": "f0351c60c67e199244a6b23d804a2047c65d3a405888d299717393fd7ebf4c38"
+  },
+  {
+    "path": "Освещение/DimmerRS485/legacy/full_setup_dimmer.cpp",
+    "category": "Освещение",
+    "description": "Диммер MimiSmart",
+    "tag": "item",
+    "size": 10193,
+    "sha256": "17d3d09035457b83e97006018d61804b1b84d9ea86772053c1e09addd4bddb6d"
+  },
+  {
+    "path": "Освещение/DimmerRS485/legacy/MimiSmart_Dimmer.cpp",
+    "category": "Освещение",
+    "description": "Диммер MimiSmart",
+    "tag": "item",
+    "size": 3533,
+    "sha256": "26f6f9266b26e972210d22924b88aae28ab0d6b500f6378ea848ec59dd245b5d"
+  },
+  {
+    "path": "Освещение/DimmerRS485/legacy/MimiSmart_Dimmer_v2.cpp",
+    "category": "Освещение",
+    "description": "Диммер MimiSmart",
+    "tag": "item",
+    "size": 4275,
+    "sha256": "b7a78f0971794a121a8fb0976c7093b2916ef9cdf8334f46426a2bbb58807820"
+  },
+  {
+    "path": "Освещение/DimmerRS485/Защита диммера.c",
+    "category": "Освещение",
+    "description": "Защита диммера",
+    "tag": "item",
+    "size": 2043,
+    "sha256": "a7d82b955ba41b744b7e4198befabfa040d835991375faa7cfbab61f3bcb811f"
+  },
+  {
+    "path": "Освещение/DimmerRS485/Пороги.c",
+    "category": "Освещение",
+    "description": "Пороги диммера",
+    "tag": "item",
+    "size": 1887,
+    "sha256": "092a1a1d2aca1db00c1e43e90b2357c1c1484e7cbfefa7b794876f8dc6f45d1b"
+  },
+  {
+    "path": "Освещение/DimmerRS485/Смена ID.cpp",
+    "category": "Освещение",
+    "description": "Смена ID диммера",
+    "tag": "item",
+    "size": 884,
+    "sha256": "e70de6a1d1d366bfda57913e0076e6cf9c0d2522001c0a1e10f4cea2608d794e"
+  },
+  {
+    "path": "Освещение/DimmerRS485/Смена фронта.c",
+    "category": "Освещение",
+    "description": "Смена фронта",
+    "tag": "item",
+    "size": 1021,
+    "sha256": "5bd0727c40b451a20d6128adc511b05dc2d2bd34a16e646734c3e76446d72799"
+  },
+  {
+    "path": "Освещение/EcoDim/EcoDim с температурой света.cpp",
+    "category": "Освещение",
+    "description": "Диммер ECODIM br 19200 virtual:32-DDDDDDDD  virtual:40-DDDDDDDD  virtual:48-DDD",
+    "tag": "import-script",
+    "size": 12732,
+    "sha256": "daecb412057c2fc98bb1a5d5797afa25ee50049d11be7f7f23484bd4106dea12"
+  },
+  {
+    "path": "Освещение/EcoDim/EcoDim.cpp",
+    "category": "Освещение",
+    "description": "Диммер ECODIM br 19200 virtual:32-DDDDDDDD  virtual:40-DDDDDDDD  virtual:48-DDD",
+    "tag": "import-script",
+    "size": 6175,
+    "sha256": "6bd43dbe840a4ed7597a91a5efbafc4f520b78ebae88349656027c82bb2c28d7"
+  },
+  {
+    "path": "Освещение/EcoDim/ModBus_TCP/EcoDim.cpp",
+    "category": "Освещение",
+    "description": "DALI",
+    "tag": "import-script",
+    "size": 4599,
+    "sha256": "03dcfafd1ceb48ec3c25c0fc3a06db8bd3b840dcb8dd947af806ceeee8320fee"
+  },
+  {
+    "path": "Освещение/MMDALI/MMDALI.c",
+    "category": "Освещение",
+    "description": "Диммер MimiSmart",
+    "tag": "import-script",
+    "size": 3839,
+    "sha256": "c8dff4e8717b0c4741a88ffd54f787e65b3702cdbda594be190b39d977793f5c"
+  },
+  {
+    "path": "Освещение/MMDALI/readme.md",
+    "category": "Освещение",
+    "description": "",
+    "tag": "",
+    "size": 1049,
+    "sha256": "94547d6d0eeacfe567253a6a9a97e37f5168bc1a5ed16842b6573eb5337b7f41"
+  },
+  {
+    "path": "Освещение/MMDALI/rememberDALI.c",
+    "category": "Освещение",
+    "description": "Запоминание MimiSmart",
+    "tag": "import-script",
+    "size": 13295,
+    "sha256": "b212fe8a3ef0665f3bb862fcf01d2d11e3038410e3e66c6aff2fa6cedceef343"
+  },
+  {
+    "path": "Освещение/АвтоВключение.cpp",
+    "category": "Освещение",
+    "description": "АвтоВключение",
+    "tag": "item",
+    "size": 678,
+    "sha256": "db97b79632a5139ac2470e70f5434b334eb6f5fa9e6fa947e5c64656fa3865b3"
+  },
+  {
+    "path": "Освещение/БудильникДиммер.cpp",
+    "category": "Освещение",
+    "description": "Будильник",
+    "tag": "item",
+    "size": 10568,
+    "sha256": "fcf1cf1d23c535247c7af55a7bdd796965fcb391da0c73be594d695ccd585811"
+  },
+  {
+    "path": "Освещение/БудильникДиммер_v2.cpp",
+    "category": "Освещение",
+    "description": "Будильник",
+    "tag": "item",
+    "size": 7685,
+    "sha256": "fe215eeb8b472c2b9a3d3a4bfeacc4d4996e9aae9a6886d4ac09a020774c87d3"
+  },
+  {
+    "path": "Освещение/ВКЛ-ВЫКЛ свет разные кнопки.cpp",
+    "category": "Освещение",
+    "description": "Свет к кнопкам",
+    "tag": "import-script",
+    "size": 1572,
+    "sha256": "9dfc9bd56f5e82a3351ceecc046611edb45d24e657d0d849c34f181a7649fde1"
+  },
+  {
+    "path": "Освещение/Всегда включение.cpp",
+    "category": "Освещение",
+    "description": "Всегда ВКЛ",
+    "tag": "import-script",
+    "size": 1837,
+    "sha256": "4b82fd43d11196585a26dbacb57ba2590229b219b3a5eaa3f687dd05613ec150"
+  },
+  {
+    "path": "Освещение/Выключение через время.cpp",
+    "category": "Освещение",
+    "description": "Выкл. свет по таймеру",
+    "tag": "item",
+    "size": 822,
+    "sha256": "4d60c2f8b049e5aeeb3345828aa2145fc63f0e65c3883e366a433ac3971eedce"
+  },
+  {
+    "path": "Освещение/Диммер по кнопкам.cpp",
+    "category": "Освещение",
+    "description": "Диммирование по кнопкам",
+    "tag": "import-script",
+    "size": 2683,
+    "sha256": "ccdc5a1b4bc4bfbddf9eebc4c80974f218d2efab0cda5de25080591378262ab3"
+  },
+  {
+    "path": "Освещение/Диммер по кнопке v2.cpp",
+    "category": "Освещение",
+    "description": "Диммер по кнопке v2",
+    "tag": "import-script",
+    "size": 1986,
+    "sha256": "5066516c00aa585c61393e6412a076cfa631f8d06bd15e3d45998a3a411d66e3"
+  },
+  {
+    "path": "Освещение/Объединение диммеров.cpp",
+    "category": "Освещение",
+    "description": "Звонок на медиаточку",
+    "tag": "import-script",
+    "size": 4234,
+    "sha256": "f6cbe356bd81981cce3db23940a98be18cc1182645e88fd222ffb1f8821793a0"
+  },
+  {
+    "path": "Освещение/Свет к геркону.cpp",
+    "category": "Освещение",
+    "description": "Контактор-геркон",
+    "tag": "import-script",
+    "size": 499,
+    "sha256": "02048140e096a2ca692384ba39bf995b4ec8c3f8b2a560c682dd7619d0daba29"
+  },
+  {
+    "path": "Освещение/Световая схема 2.0.cpp",
+    "category": "Освещение",
+    "description": "Сценарий",
+    "tag": "item",
+    "size": 7235,
+    "sha256": "04d9a74cad91896bb7ffe460f583ecf95b33e99feacaefec5298e85f9f5cd2ff"
+  },
+  {
+    "path": "Освещение/Срез диапозона диммера.cpp",
+    "category": "Освещение",
+    "description": "Диммер с обрезкой",
+    "tag": "import-script",
+    "size": 861,
+    "sha256": "0857ef83d60f71e5a4930f9465996f1a6163494490e471700196637583e9c16d"
+  },
+  {
+    "path": "Освещение/Яркость димера по умолчанию.cpp",
+    "category": "Освещение",
+    "description": "Яркость диммеров по умолчанию",
+    "tag": "import-script",
+    "size": 7244,
+    "sha256": "f6657d0664dfefe193c315c71e525088511811fa9845ded84af74f110e17e1dd"
+  },
+  {
+    "path": "Освещение/Яркость диммера по времени - 2.cpp",
+    "category": "Освещение",
+    "description": "Диммер по времени",
+    "tag": "import-script",
+    "size": 5433,
+    "sha256": "b8441785c9f754e7d524c3a034d3d83311081ff3f577a42523cfddb4ea00dfe2"
+  },
+  {
+    "path": "Освещение/Яркость диммера по времени.cpp",
+    "category": "Освещение",
+    "description": "По времени",
+    "tag": "import-script",
+    "size": 5507,
+    "sha256": "e88abf02d706f8f4d5446a39e040c8e71a635d02f6462934b7d25aa761494cd5"
+  },
+  {
+    "path": "Стенд/Я пришел.c",
+    "category": "Стенд",
+    "description": "Я пришел",
+    "tag": "item",
+    "size": 2338,
+    "sha256": "51464734d494219cb0a579a9c0c22fbf47faf39cd8a48000948c79cb035a0626"
+  },
+  {
+    "path": "Сторонее/Carel_humidifier.txt",
+    "category": "Сторонее",
+    "description": "",
+    "tag": "",
+    "size": 10503,
+    "sha256": "6ea181cee62f2a4f6bf9b9aed2fae8793679218cd8d65443f06dabc0958d738d"
+  },
+  {
+    "path": "Сторонее/Larnitech_eBus_v1.0.txt",
+    "category": "Сторонее",
+    "description": "",
+    "tag": "",
+    "size": 14062,
+    "sha256": "9fdf264071b4de1b0575b7cc8565b21eebe2f31359909aea6fda9d9032e0dc18"
+  },
+  {
+    "path": "Тесты/массивы кондиционеров.cpp",
+    "category": "Тесты",
+    "description": "Кондиционеры",
+    "tag": "import-script",
+    "size": 8038,
+    "sha256": "9b8ff843fa41040959148f8552edc8856172076f55c759a2a036c65d4e311d84"
+  },
+  {
+    "path": "Тесты/циклы кондиционеров.cpp",
+    "category": "Тесты",
+    "description": "Кондиционеры",
+    "tag": "import-script",
+    "size": 9441,
+    "sha256": "773ce8d8105ad86f3a78f4e1645f810e4bcb5c6488c7f23bb93a279a529e9ec3"
+  },
+  {
+    "path": "Уведомления в TG/readme.md",
+    "category": "Уведомления в TG",
+    "description": "",
+    "tag": "",
+    "size": 681,
+    "sha256": "fd9fdc0802885b85509bb987ff36c43341c7f0bc4c453d8ced51f00df49feeb8"
+  },
+  {
+    "path": "Шторы/1 штора 3 кнопки.cpp",
+    "category": "Шторы",
+    "description": "Скрипт для управления шторами(гардинами, жалюзями) с кнопок",
+    "tag": "import-script",
+    "size": 2431,
+    "sha256": "e7b1aaf31795a19a409f87a498b01a1e58b8e5760d468e86f35c47c2e0780022"
+  },
+  {
+    "path": "Шторы/2 шторы по 1 или 2 нажатию.cpp",
+    "category": "Шторы",
+    "description": "Скрипт для управления шторами(гардинами, жалюзями) с кнопок",
+    "tag": "import-script",
+    "size": 2528,
+    "sha256": "4becde10e4bf991dba00691f105acc6427d149721aa93de37344d7c8785a423c"
+  },
+  {
+    "path": "Шторы/Виртуальная штора.txt",
+    "category": "Шторы",
+    "description": "Добавление виртуального устройства для управления жалюзи",
+    "tag": "import-script",
+    "size": 2818,
+    "sha256": "7fb6e6a232088f9968f6df00d7992f0e7f008c3aaab410b84fae806ca2fdfd7d"
+  },
+  {
+    "path": "Шторы/Все шторы по очереди.cpp",
+    "category": "Шторы",
+    "description": "Групповое управление шторами",
+    "tag": "import-script",
+    "size": 5115,
+    "sha256": "511ef3413bd902ba5dbe118acfa3e791e32d01190fbff17a551d99f7b2e0e7d1"
+  },
+  {
+    "path": "Шторы/Групповое управление.cpp",
+    "category": "Шторы",
+    "description": "Групповое управление шторами по Мастер шторе",
+    "tag": "import-script",
+    "size": 9821,
+    "sha256": "8eb839fdd303863eafd3043f334161ff10ce374f03c202b95f19a7d5c9ed3dcf"
+  },
+  {
+    "path": "Шторы/Групповое управление.txt",
+    "category": "Шторы",
+    "description": "Групповое управление шторами по Мастер шторе",
+    "tag": "import-script",
+    "size": 9028,
+    "sha256": "90eae1242d55ab5504336f4dca86bd237dc7ab36a8443354ea9b69f857e556f9"
+  },
+  {
+    "path": "Шторы/Лютрон на кнопки.cpp",
+    "category": "Шторы",
+    "description": "Лютрон",
+    "tag": "import-script",
+    "size": 4344,
+    "sha256": "d68fd1717fb6b8422c2bcf202d93058434b1dd65762ae832ca37ab0079defa98"
+  },
+  {
+    "path": "Шторы/Штора IOX откр-закр-стоп.cpp",
+    "category": "Шторы",
+    "description": "Добавление виртуального устройства для управления жалюзи",
+    "tag": "import-script",
+    "size": 3619,
+    "sha256": "fa44575deb475b774a3977cb6ec7f15d551bdc7d6c7e1203555cc8be39d6f04d"
+  },
+  {
+    "path": "Шторы/Штора IOX.cpp",
+    "category": "Шторы",
+    "description": "Добавление виртуального устройства для управления жалюзи",
+    "tag": "import-script",
+    "size": 3625,
+    "sha256": "7f432ecfbe5d0e82f8b5f24eca22748c4c74de2849f1d72197f5fec9224f1eef"
+  },
+  {
+    "path": "Шторы/Штора RHX.cpp",
+    "category": "Шторы",
+    "description": "Штора RHX",
+    "tag": "import-script",
+    "size": 3292,
+    "sha256": "9734ce21e77c74eff84042629dd6111f7458f8bd378208903547ef41424bcc4f"
+  },
+  {
+    "path": "Шторы/Штора в item.cpp",
+    "category": "Шторы",
+    "description": "Штора",
+    "tag": "item",
+    "size": 596,
+    "sha256": "230bbcac21e6412060591f8a586f874a26c391cf1266cb6ed9223352cc018708"
+  },
+  {
+    "path": "Шторы/Штора на 1 кнопке.txt",
+    "category": "Шторы",
+    "description": "Штора",
+    "tag": "import-script",
+    "size": 1174,
+    "sha256": "7be3ef6fd484f912091afb463cf2e3f046edcc04e65676296034b8f652f90f7e"
+  },
+  {
+    "path": "Шторы/Штора-будильник.cpp",
+    "category": "Шторы",
+    "description": "Будильник-Штора",
+    "tag": "item",
+    "size": 579,
+    "sha256": "df949927fb389675ce7d2dc44c8ae168dc970143102eaf33ce0a430c60f86e6a"
+  },
+  {
+    "path": "Шторы/Шторы в 2 Item.cpp",
+    "category": "Шторы",
+    "description": "Штора - 2 item",
+    "tag": "item",
+    "size": 798,
+    "sha256": "eca070d7fc717da8760811a813e10c88ead46ca26f422ed45e36715735692ce7"
+  },
+  {
+    "path": "Шторы/Шторы в Item.cpp",
+    "category": "Шторы",
+    "description": "Штора - item",
+    "tag": "item",
+    "size": 591,
+    "sha256": "6cd2fb09089ffee6021d191e1a937f6c8b76a1f16aa8f54fedfc3da94cb837d1"
+  },
+  {
+    "path": "Шторы/Шторы по 1 или 2 нажатию.cpp",
+    "category": "Шторы",
+    "description": "Шторы 1 нажатие - открыть 2 - закрыть",
+    "tag": "import-script",
+    "size": 1106,
+    "sha256": "3f97e4c9ba1ea8cccb76ae3c8062cd8936426d25765b852d6a08c6872bae6209"
+  }
+]
