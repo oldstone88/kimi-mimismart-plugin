@@ -14,7 +14,8 @@ from pathlib import Path
 
 from pnr_audit import (
     LIGHT_TYPES, Project, SCENARIOS, adapt_code, area_text, audit, canonical_code,
-    is_system_area, load_template, normalize, public_device, source_commit,
+    is_scenario_area, is_system_area, load_template, local_tag, normalize,
+    public_device, source_commit,
 )
 from validate_script import validate
 
@@ -182,9 +183,25 @@ def build_package(logic: Path, scripts_dir: Path, output: Path) -> dict:
     used_addresses = {d["addr"] for d in project.devices if d["addr"]}
     used_ids = {script["id"] for script in project.scripts if script["id"]}
     used_ids.update(address.split(":", 1)[0] for address in used_addresses if ":" in address)
-    parent_map = {child: parent for parent in project.root.iter() for child in parent}
-    base_scripts = [script for key in SCENARIOS for script in project.matched(key)]
-    insert_parent = parent_map.get(base_scripts[0]["element"], project.root) if base_scripts else project.root
+    scenario_areas = [
+        element for element in project.root.iter()
+        if local_tag(element) == "area" and is_scenario_area((element.attrib.get("name", ""),))
+    ]
+    insert_parent: ET.Element | None = None
+
+    def scenario_insert_parent() -> ET.Element:
+        nonlocal insert_parent
+        if insert_parent is not None:
+            return insert_parent
+        if len(scenario_areas) > 1:
+            raise ValueError("Найдено несколько областей «Сценарии»; выберите нужную вручную")
+        if scenario_areas:
+            insert_parent = scenario_areas[0]
+        else:
+            insert_parent = ET.Element("area", {"name": "Сценарии"})
+            project.root.append(insert_parent)
+        return insert_parent
+
     generated_paths: dict[str, Path] = {}
     auto_address = next((s["addr"] for s in project.matched("automation") if s["addr"]), "")
 
@@ -281,7 +298,7 @@ def build_package(logic: Path, scripts_dir: Path, output: Path) -> dict:
                                 "path": definition["file"], **missing_group["parameters"],
                             }
                             element = ET.Element("item", attributes)
-                            insert_parent.append(element)
+                            scenario_insert_parent().append(element)
                             generated_paths[key] = staging / definition["file"]
                             write_text(generated_paths[key], code)
                             report["actions"].append({
@@ -330,7 +347,7 @@ def build_package(logic: Path, scripts_dir: Path, output: Path) -> dict:
                     element = ET.Element("item", attributes)
                     if key == "automation":
                         auto_address = address
-                insert_parent.append(element)
+                scenario_insert_parent().append(element)
                 report["actions"].append({
                     "scenario": definition["title"], "kind": f"add-{kind}",
                     "description": f"Создать {variant['name']} ({address}), файл {definition['file']}",

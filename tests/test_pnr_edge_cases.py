@@ -46,6 +46,19 @@ class PnrEdgeCaseTests(unittest.TestCase):
         self.assertEqual(off.attrib["U00"], "10:2")
         self.assertNotIn("U01", off.attrib)
 
+    def test_base_script_outside_scenarios_needs_review(self) -> None:
+        self.logic.write_text("""<smarthouse>
+          <area name="Комната">
+            <item type="lamp" addr="10:1" name="Точки"/>
+            <item type="script" addr="100:1" name="Автоматизации" path="3-AUTOALL.txt" U00="10:1"/>
+          </area>
+        </smarthouse>""", encoding="utf-8")
+        (self.temp / "3-AUTOALL.txt").write_text(load_template("automation"), encoding="utf-8")
+        report = audit(Project(self.logic, self.temp))
+        scenario = report["scenarios"]["automation"]
+        self.assertEqual(scenario["status"], "needs_review")
+        self.assertIn("base-scenario-area", {issue["code"] for issue in scenario["reviewIssues"]})
+
     def test_cross_zone_binding_becomes_question_not_proposal(self) -> None:
         self.logic.write_text("""<smarthouse>
           <area name="Кухня"><item type="leak-sensor" addr="10:1" name="Протечка"/></area>

@@ -77,6 +77,10 @@ def is_system_area(path: tuple[str, ...]) -> bool:
     return any(normalize(part) in SYSTEM_AREAS for part in path)
 
 
+def is_scenario_area(path: tuple[str, ...]) -> bool:
+    return bool(path) and normalize(path[-1]) == "сценарии"
+
+
 def public_device(device: dict) -> dict:
     return {
         "addr": device["addr"], "name": device["name"], "type": device["type"],
@@ -623,6 +627,11 @@ def audit(project: Project) -> dict:
         notes: list[str] = []
         review: list[dict] = []
         for entry, script in zip(entries, scripts):
+            if not is_scenario_area(script["area_path"]):
+                review.append({
+                    "severity": "error", "code": "base-scenario-area",
+                    "message": f"Базовый сценарий «{entry['name']}» должен находиться в области «Сценарии»; сейчас: {entry['area'] or 'корень'}",
+                })
             review.extend(entry_review_issues(entry))
             code, _ = project.code(script)
             if code:

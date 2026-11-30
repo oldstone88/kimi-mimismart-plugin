@@ -106,6 +106,13 @@ class PnrTests(unittest.TestCase):
         self.assertEqual(valves["50:1"].attrib.get("temperature-sensors"), "40:1")
         self.assertEqual(valves["50:2"].attrib.get("temperature-sensors"), "40:2")
         self.assertNotIn("leak-sensors", valves["2:1"].attrib)
+        base_paths = {"3-AUTOALL.txt", "3-ONOFFALL.txt", "3-masterJal.txt", "3-cleaning.txt", "3-prisutstvie.txt"}
+        base_elements = [element for element in proposed.iter() if element.attrib.get("path") in base_paths]
+        parents = {child: parent for parent in proposed.iter() for child in parent}
+        self.assertEqual(len(base_elements), 6)
+        for element in base_elements:
+            self.assertEqual(parents[element].tag, "area")
+            self.assertEqual(parents[element].attrib.get("name"), "Сценарии")
         for action in package_report["actions"]:
             if action.get("validation"):
                 self.assertEqual(action["validation"]["errors"], 0, action["description"])
