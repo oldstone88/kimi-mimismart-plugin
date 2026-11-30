@@ -1,22 +1,23 @@
 {
   "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
   "name": "mimismart-assistant",
-  "version": "0.1.0+local.20261130-131446",
-  "description": "Создаёт и проверяет скрипты MimiScript и фрагменты logic.xml для системы умного дома MimiSmart по документации и примерам сообщества.",
+  "version": "0.1.0+local.20261130-153807",
+  "description": "Создаёт и проверяет скрипты MimiScript, проводит базовую ПНР logic.xml и готовит безопасные пакеты изменений MimiSmart.",
   "keywords": [
     "MimiSmart",
     "MimiScript",
     "умный дом",
     "автоматизация",
-    "logic.xml"
+    "logic.xml",
+    "ПНР"
   ],
   "author": "Локальный разработчик",
   "license": "MIT",
   "skillInstructions": "",
   "interface": {
     "displayName": "MimiSmart Ассистент",
-    "shortDescription": "Создание и проверка скриптов MimiSmart в Kimi",
-    "longDescription": "Создаёт и проверяет скрипты MimiScript и фрагменты logic.xml для системы умного дома MimiSmart по документации и примерам сообщества.",
+    "shortDescription": "Скрипты и базовая ПНР MimiSmart в Kimi",
+    "longDescription": "Создаёт и проверяет MimiScript, анализирует logic.xml, подготавливает базовые сценарии ПНР, привязки датчиков, backup и diff без автоматической записи на контроллер.",
     "developerName": "Локальный разработчик",
     "websiteURL": "",
     "iconUrl": "",
@@ -24,14 +25,14 @@
     "defaultLocale": "en-US",
     "locales": "./locales/",
     "tryPrompts": [
+      "Сделай базовую ПНР на объекте по моему logic.xml",
       "Создай скрипт защиты от протечки по моему logic.xml",
-      "Найди пример управления климатом и адаптируй его под мои устройства",
       "Проверь скрипт MimiScript и объясни возможные ошибки"
     ],
     "skillOverrides": {
       "mimismart-assistant": {
         "displayName": "MimiSmart Ассистент",
-        "description": "MimiSmart, MimiScript, MimiLogic и logic.xml: создание, поиск и проверка скриптов автоматизации умного дома."
+        "description": "MimiSmart, MimiScript, MimiLogic и logic.xml: создание и проверка скриптов, read-only аудит и подготовка безопасной базовой ПНР."
       }
     }
   },

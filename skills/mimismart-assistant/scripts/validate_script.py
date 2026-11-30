@@ -164,9 +164,23 @@ def check_metadata(code: str) -> tuple[list[dict], dict | None]:
     return issues, metadata
 
 
+def time_literal_spans(cleaned: str) -> list[tuple[int, int]]:
+    """Исключает 19:00-01:00 из поиска адресов ID:SUBID."""
+    spans = []
+    for match in re.finditer(r"(?<!\d)(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})(?!\d)", cleaned):
+        hours = (int(match.group(1)), int(match.group(3)))
+        minutes = (int(match.group(2)), int(match.group(4)))
+        if all(0 <= hour <= 23 for hour in hours) and all(0 <= minute <= 59 for minute in minutes):
+            spans.append(match.span())
+    return spans
+
+
 def check_addresses(code: str, cleaned: str) -> list[dict]:
     issues = []
+    time_spans = time_literal_spans(cleaned)
     for match in ADDRESS_RE.finditer(cleaned):
+        if any(start <= match.start() and match.end() <= end for start, end in time_spans):
+            continue
         device_id, sub_id = int(match.group(1)), int(match.group(2))
         if not (1 <= device_id <= 2048 and 1 <= sub_id <= 255):
             issues.append({
@@ -278,7 +292,10 @@ def check_logic_references(code: str, cleaned: str, logic_path: str) -> list[dic
     known.discard(None)
     issues = []
     checked = set()
+    time_spans = time_literal_spans(cleaned)
     for match in ADDRESS_RE.finditer(cleaned):
+        if any(start <= match.start() and match.end() <= end for start, end in time_spans):
+            continue
         address = match.group(0)
         if address in checked:
             continue
