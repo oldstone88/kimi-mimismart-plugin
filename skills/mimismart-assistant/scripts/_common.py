@@ -1,13 +1,29 @@
 from __future__ import annotations
 
 import json
+import os
 import re
+import sys
 from pathlib import Path
 from typing import Any
 
 SKILL_DIR = Path(__file__).resolve().parent.parent
-EXAMPLES_DIR = SKILL_DIR / "examples"
 REFERENCES_DIR = SKILL_DIR / "references"
+
+
+def default_cache_dir() -> Path:
+    if sys.platform == "win32":
+        base = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local"))
+    elif sys.platform == "darwin":
+        base = Path.home() / "Library" / "Caches"
+    else:
+        base = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache"))
+    return base / "kimi-mimismart-assistant"
+
+
+CACHE_DIR = Path(os.environ["MIMISMART_CACHE_DIR"]).expanduser() if os.environ.get("MIMISMART_CACHE_DIR") else default_cache_dir()
+SOURCE_DIR = CACHE_DIR / "source"
+EXAMPLES_DIR = CACHE_DIR / "examples"
 
 
 def read_text(path: Path, max_bytes: int = 2_000_000) -> str:

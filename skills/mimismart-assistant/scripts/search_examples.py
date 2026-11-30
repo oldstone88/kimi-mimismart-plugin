@@ -3,15 +3,29 @@ from __future__ import annotations
 
 import argparse
 import json
-from pathlib import Path
 
 from _common import EXAMPLES_DIR, read_text, safe_example_path
 
 WARNING = "Примеры сообщества не проверены; используйте как референс, а не как гарантированно рабочий код."
 
 
+def load_catalog() -> list[dict]:
+    path = EXAMPLES_DIR / "catalog.json"
+    if not path.is_file():
+        raise FileNotFoundError(
+            "Примеры ещё не синхронизированы. Сначала запустите scripts/sync_examples.py; "
+            f"локальный кэш: {EXAMPLES_DIR}"
+        )
+    return json.loads(read_text(path))
+
+
+def source_commit() -> str:
+    path = EXAMPLES_DIR / "source-commit.txt"
+    return read_text(path).strip() if path.is_file() else ""
+
+
 def search(query: str, category: str = "", device_type: str = "", limit: int = 5) -> list[dict]:
-    catalog = json.loads(read_text(EXAMPLES_DIR / "catalog.json"))
+    catalog = load_catalog()
     terms = query.casefold().split()
     category_folded = category.casefold().strip()
     device_folded = device_type.casefold().strip()
@@ -61,7 +75,7 @@ def search(query: str, category: str = "", device_type: str = "", limit: int = 5
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Поиск по примерам MimiSmart")
+    parser = argparse.ArgumentParser(description="Поиск по синхронизированным примерам MimiSmart")
     parser.add_argument("query", nargs="?", default="", help="Слова через пробел")
     parser.add_argument("--category", default="", help="Фильтр по категории")
     parser.add_argument("--device-type", default="", help="Например valve или leak-sensor")
@@ -69,17 +83,22 @@ def main() -> None:
     parser.add_argument("--get", metavar="PATH", help="Вывести один пример целиком")
     args = parser.parse_args()
 
-    if args.get:
-        print(read_text(safe_example_path(args.get)), end="")
-        return
+    try:
+        if args.get:
+            load_catalog()
+            print(read_text(safe_example_path(args.get)), end="")
+            return
 
-    limit = max(1, min(args.limit, 10))
-    results = search(args.query, args.category, args.device_type, limit)
-    print(json.dumps({
-        "count": len(results),
-        "results": results,
-        "warning": WARNING,
-    }, ensure_ascii=False, indent=2))
+        limit = max(1, min(args.limit, 10))
+        results = search(args.query, args.category, args.device_type, limit)
+        print(json.dumps({
+            "count": len(results),
+            "sourceCommit": source_commit(),
+            "results": results,
+            "warning": WARNING,
+        }, ensure_ascii=False, indent=2))
+    except (FileNotFoundError, ValueError, json.JSONDecodeError) as exc:
+        parser.exit(1, f"Ошибка поиска: {exc}\n")
 
 
 if __name__ == "__main__":
