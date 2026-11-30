@@ -81,7 +81,10 @@
 # Read-only снимок по существующей SSH-авторизации
 python3 skills/mimismart-assistant/scripts/pnr_snapshot.py root@IP:12522 --output "./snapshot"
 
-# Только аудит
+# Живой read-only аудит с автоматическим удалением временных XML и скриптов
+python3 skills/mimismart-assistant/scripts/pnr_live_audit.py root@IP:12522 --output "./audit.json" --temp-dir "."
+
+# Только аудит сохранённого снимка
 python3 skills/mimismart-assistant/scripts/pnr_audit.py "./snapshot/logic.xml" --scripts-dir "./snapshot"
 
 # Backup, скрипты, предлагаемый XML, diff и отчёты; без применения

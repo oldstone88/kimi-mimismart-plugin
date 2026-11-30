@@ -31,6 +31,17 @@
 
 ## Аудит
 
+Для живого read-only аудита без постоянного снимка:
+
+```bash
+python3 scripts/pnr_live_audit.py root@IP:12522 \
+  --output "/рабочая-область/audit.json" --temp-dir "/рабочая-область"
+```
+
+Временные XML и скрипты автоматически удаляются после аудита и при ошибке. Проверь в результате `temporaryFilesRemoved: true`. После показа результатов удали JSON, если пользователь не просил сохранить отчёт.
+
+Для аудита сохранённого снимка:
+
 ```bash
 python3 scripts/pnr_audit.py "/снимок/logic.xml" \
   --scripts-dir "/снимок" --output "/новый-каталог/audit.json"
