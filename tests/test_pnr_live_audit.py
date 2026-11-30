@@ -15,18 +15,27 @@ from pnr_live_audit import live_audit  # noqa: E402
 
 
 class FakeSsh:
-    def __init__(self, target: dict, interactive: bool, timeout: int):
+    last_instance = None
+
+    def __init__(self, target: dict, interactive: bool, timeout: int, control_dir: Path | None = None):
         self.target = target
+        self.control_dir = control_dir
+        self.closed = False
+        FakeSsh.last_instance = self
 
     def read(self, command: str, limit: int, timeout: int | None = None) -> bytes:
         if "cat -- /home/sh2/logic.xml" in command:
             return b'<smarthouse><area name="Corridor"><item type="lamp" addr="10:1" name="Main"/></area></smarthouse>'
         raise AssertionError(command)
 
+    def close(self) -> bool:
+        self.closed = True
+        return True
+
 
 class LiveAuditTests(unittest.TestCase):
     def test_live_audit_removes_temporary_project(self) -> None:
-        base = Path(tempfile.mkdtemp(prefix="mimismart-live-test-"))
+        base = Path(tempfile.mkdtemp(prefix="mimismart-live-test-")).resolve()
         try:
             output = base / "report.json"
             target = {"user": "root", "host": "192.0.2.10", "port": 12522, "destination": "root@192.0.2.10"}
@@ -36,6 +45,9 @@ class LiveAuditTests(unittest.TestCase):
             self.assertFalse(result["remoteChanges"])
             report = json.loads(output.read_text(encoding="utf-8"))
             self.assertTrue(report["safety"]["temporaryFilesRemoved"])
+            self.assertTrue(report["safety"]["sshConnectionClosed"])
+            self.assertTrue(FakeSsh.last_instance.closed)
+            self.assertEqual(FakeSsh.last_instance.control_dir.parent, base)
             self.assertEqual(report["scenarios"]["on_off_all"]["status"], "missing")
             self.assertEqual([path for path in base.iterdir() if path.name != "report.json"], [])
         finally:

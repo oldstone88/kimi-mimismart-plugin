@@ -7,10 +7,19 @@ from pathlib import Path, PurePosixPath
 SCRIPTS = Path(__file__).resolve().parents[1] / "skills" / "mimismart-assistant" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
-from pnr_snapshot import parse_target, validate_remote_logic  # noqa: E402
+from pnr_snapshot import ReadOnlySsh, parse_target, validate_remote_logic  # noqa: E402
 
 
 class SnapshotTests(unittest.TestCase):
+    def test_control_path_is_short_and_relative_to_temporary_directory(self) -> None:
+        target = parse_target("root@192.0.2.10:12522", "root", 22)
+        control_dir = Path("/workspace/.live-audit/.mimismart-live-example")
+        ssh = ReadOnlySsh(target, True, 45, control_dir=control_dir)
+        self.assertEqual(ssh.cwd, str(control_dir))
+        self.assertIn("ControlPath=s-%C", ssh.options)
+        self.assertNotIn(str(control_dir), " ".join(ssh.options))
+        self.assertLess(len("s-" + "0" * 64), 104)
+
     def test_target_with_port(self) -> None:
         target = parse_target("root@192.0.2.10:12522", "root", 22)
         self.assertEqual(target["destination"], "root@192.0.2.10")

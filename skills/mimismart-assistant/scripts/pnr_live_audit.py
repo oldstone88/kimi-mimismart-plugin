@@ -22,9 +22,10 @@ def live_audit(target: dict, output: Path, remote_logic_value: str, interactive:
     temp_dir = temp_dir.expanduser().resolve()
     if not temp_dir.is_dir():
         raise ValueError("Временный каталог должен существовать")
-    ssh = ReadOnlySsh(target, interactive, timeout)
     remote_logic = validate_remote_logic(remote_logic_value) if remote_logic_value else None
     temporary_path = Path(tempfile.mkdtemp(prefix=".mimismart-live-", dir=temp_dir))
+    ssh = ReadOnlySsh(target, interactive, timeout, control_dir=temporary_path)
+    connection_closed = False
     try:
         selected_logic = remote_logic or discover_logic(ssh)
         logic_bytes = ssh.read(f"cat -- {shlex.quote(str(selected_logic))}", MAX_LOGIC_BYTES)
@@ -51,9 +52,11 @@ def live_audit(target: dict, output: Path, remote_logic_value: str, interactive:
             "message": "Живой read-only аудит; XML и скрипты во временном каталоге, удаляемом автоматически",
         })
     finally:
+        connection_closed = ssh.close()
         import shutil
         shutil.rmtree(temporary_path, ignore_errors=True)
     result["safety"]["temporaryFilesRemoved"] = not temporary_path.exists()
+    result["safety"]["sshConnectionClosed"] = connection_closed
     if not result["safety"]["temporaryFilesRemoved"]:
         raise RuntimeError("Не удалось подтвердить удаление временного каталога")
     output.parent.mkdir(parents=True, exist_ok=True)

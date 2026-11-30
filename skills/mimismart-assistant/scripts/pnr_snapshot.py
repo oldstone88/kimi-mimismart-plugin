@@ -32,20 +32,44 @@ def parse_target(value: str, default_user: str, default_port: int) -> dict:
 
 
 class ReadOnlySsh:
-    def __init__(self, target: dict, interactive: bool, timeout: int):
+    def __init__(self, target: dict, interactive: bool, timeout: int, control_dir: Path | None = None):
         self.target = target
         self.timeout = timeout
+        self.control_path: str | None = None
+        self.cwd: str | None = None
         self.options = [
             "ssh", "-p", str(target["port"]), "-o", "ConnectTimeout=15",
             "-o", f"BatchMode={'no' if interactive else 'yes'}",
         ]
+        if control_dir is not None:
+            # UNIX-сокеты OpenSSH ограничены примерно 104 байтами. Короткий
+            # относительный ControlPath работает от временного cwd и остаётся в workspace.
+            self.control_path = "s-%C"
+            self.cwd = str(control_dir)
+            self.options.extend([
+                "-o", "ControlMaster=auto", "-o", f"ControlPath={self.control_path}",
+                "-o", "ControlPersist=300",
+            ])
+
+    def close(self) -> bool:
+        if self.control_path is None:
+            return True
+        try:
+            result = subprocess.run(
+                [*self.options, "-O", "exit", self.target["destination"]],
+                stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=10, check=False,
+                cwd=self.cwd,
+            )
+            return result.returncode == 0
+        except (OSError, subprocess.TimeoutExpired):
+            return False
 
     def read(self, remote_command: str, limit: int, timeout: int | None = None) -> bytes:
         command = [*self.options, self.target["destination"], remote_command]
         try:
             result = subprocess.run(
                 command, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                timeout=timeout or self.timeout, check=False,
+                timeout=timeout or self.timeout, check=False, cwd=self.cwd,
             )
         except FileNotFoundError as exc:
             raise RuntimeError("Не найден ssh; установите OpenSSH-клиент") from exc
@@ -69,7 +93,7 @@ def validate_remote_logic(value: str) -> PurePosixPath:
 def discover_logic(ssh: ReadOnlySsh) -> PurePosixPath:
     # Только поиск и чтение. Не отключаем проверку ключа и не скрываем ошибки SSH.
     command = "find / \\( -path /proc -o -path /sys -o -path /dev -o -path /run \\) -prune -o -type f -name logic.xml -print 2>/dev/null"
-    output = ssh.read(command, 1_000_000, timeout=60).decode("utf-8", errors="replace")
+    output = ssh.read(command, 1_000_000, timeout=max(60, ssh.timeout)).decode("utf-8", errors="replace")
     paths = [line.strip() for line in output.splitlines() if line.strip()]
     if not paths:
         raise RuntimeError("logic.xml не найден; укажите --remote-logic вручную")
