@@ -15,16 +15,22 @@ from pnr_snapshot import (
 )
 
 
-def live_audit(target: dict, output: Path, remote_logic_value: str, interactive: bool, timeout: int, temp_dir: Path) -> dict:
+def live_audit(
+    target: dict, output: Path, remote_logic_value: str, interactive: bool,
+    timeout: int, temp_dir: Path, identity_file: str = "",
+) -> dict:
     output = output.expanduser().resolve()
     if output.exists():
         raise ValueError("Файл отчёта уже существует; выберите новый путь")
     temp_dir = temp_dir.expanduser().resolve()
     if not temp_dir.is_dir():
         raise ValueError("Временный каталог должен существовать")
+    identity_path = Path(identity_file).expanduser() if identity_file else None
+    if identity_path is not None and not identity_path.is_file():
+        raise ValueError("Файл SSH-ключа не найден; проверьте --identity-file")
     remote_logic = validate_remote_logic(remote_logic_value) if remote_logic_value else None
     temporary_path = Path(tempfile.mkdtemp(prefix=".mimismart-live-", dir=temp_dir))
-    ssh = ReadOnlySsh(target, interactive, timeout, control_dir=temporary_path)
+    ssh = ReadOnlySsh(target, interactive, timeout, control_dir=temporary_path, identity_file=identity_path)
     connection_closed = False
     try:
         selected_logic = remote_logic or discover_logic(ssh)
@@ -72,12 +78,16 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=22)
     parser.add_argument("--remote-logic", default="", help="Абсолютный путь logic.xml, если их несколько")
     parser.add_argument("--interactive", action="store_true", help="Разрешить SSH спросить пароль в вашем Терминале")
+    parser.add_argument("--identity-file", default="", help="Путь к приватному SSH-ключу; содержимое ключа не сохраняется")
     parser.add_argument("--timeout", type=int, default=45)
     parser.add_argument("--temp-dir", default=".", help="Существующий каталог для автоматически удаляемых временных файлов")
     args = parser.parse_args()
     try:
         target = parse_target(args.target, args.user, args.port)
-        result = live_audit(target, Path(args.output), args.remote_logic, args.interactive, args.timeout, Path(args.temp_dir))
+        result = live_audit(
+            target, Path(args.output), args.remote_logic, args.interactive,
+            args.timeout, Path(args.temp_dir), identity_file=args.identity_file,
+        )
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (OSError, UnicodeError, ValueError, RuntimeError, ET.ParseError) as exc:
         print(json.dumps({"ok": False, "error": str(exc), "remoteChanges": False}, ensure_ascii=False, indent=2))

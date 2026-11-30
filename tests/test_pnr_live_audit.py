@@ -17,9 +17,13 @@ from pnr_live_audit import live_audit  # noqa: E402
 class FakeSsh:
     last_instance = None
 
-    def __init__(self, target: dict, interactive: bool, timeout: int, control_dir: Path | None = None):
+    def __init__(
+        self, target: dict, interactive: bool, timeout: int,
+        control_dir: Path | None = None, identity_file: Path | None = None,
+    ):
         self.target = target
         self.control_dir = control_dir
+        self.identity_file = identity_file
         self.closed = False
         FakeSsh.last_instance = self
 

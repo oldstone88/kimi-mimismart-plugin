@@ -20,6 +20,14 @@ class SnapshotTests(unittest.TestCase):
         self.assertNotIn(str(control_dir), " ".join(ssh.options))
         self.assertLess(len("s-" + "0" * 64), 104)
 
+    def test_identity_file_is_selected_exclusively(self) -> None:
+        target = parse_target("root@192.0.2.10:12522", "root", 22)
+        key = Path("/Users/test/.ssh/object_key")
+        ssh = ReadOnlySsh(target, False, 45, identity_file=key)
+        self.assertIn("-i", ssh.options)
+        self.assertIn(str(key), ssh.options)
+        self.assertIn("IdentitiesOnly=yes", ssh.options)
+
     def test_target_with_port(self) -> None:
         target = parse_target("root@192.0.2.10:12522", "root", 22)
         self.assertEqual(target["destination"], "root@192.0.2.10")

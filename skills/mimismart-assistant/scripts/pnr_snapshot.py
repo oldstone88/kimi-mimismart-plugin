@@ -32,7 +32,10 @@ def parse_target(value: str, default_user: str, default_port: int) -> dict:
 
 
 class ReadOnlySsh:
-    def __init__(self, target: dict, interactive: bool, timeout: int, control_dir: Path | None = None):
+    def __init__(
+        self, target: dict, interactive: bool, timeout: int,
+        control_dir: Path | None = None, identity_file: Path | None = None,
+    ):
         self.target = target
         self.timeout = timeout
         self.control_path: str | None = None
@@ -41,6 +44,8 @@ class ReadOnlySsh:
             "ssh", "-p", str(target["port"]), "-o", "ConnectTimeout=15",
             "-o", f"BatchMode={'no' if interactive else 'yes'}",
         ]
+        if identity_file is not None:
+            self.options.extend(["-i", str(identity_file), "-o", "IdentitiesOnly=yes"])
         if control_dir is not None:
             # UNIX-сокеты OpenSSH ограничены примерно 104 байтами. Короткий
             # относительный ControlPath работает от временного cwd и остаётся в workspace.
